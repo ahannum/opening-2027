@@ -1314,9 +1314,9 @@
       bloom3: "#a52c60",
       bloom4: "#4f0d6c",
       // 14's three send-out groups, light green to teal to deep blue so they read apart (Ariel, 11/28).
-      sendOut1: "#7ccf6b",
-      sendOut2: "#1f9e89",
-      sendOut3: "#2c4fa3",
+      sendOut1: "#b4f05a",
+      sendOut2: "#00a6c8",
+      sendOut3: "#14146e",
       // 12's Measure 7: the lower half of the diagonal that reorients (Ariel, 11/28).
       lowerDiagonal: "#3a5bd9",
       // Sixteen colors in order, red through violet, for showing when each couple goes in a cascade.
@@ -5902,7 +5902,8 @@
     const boardCss = () => document.querySelector("#board-style").textContent;
     // Changes whenever a story's frames would look different: its name, its positions or the board's styles.
     function presetFingerprint(preset) {
-      const text = `${PRESET_RENDER_VERSION}:${preset.name}:${JSON.stringify(preset.snapshots())}:${boardCss()}`;
+      // GROUP_COLORS too, so changing a color's value (not just which color a couple has) redraws.
+      const text = `${PRESET_RENDER_VERSION}:${preset.name}:${JSON.stringify(preset.snapshots())}:${boardCss()}:${JSON.stringify(GROUP_COLORS)}`;
       let hash = 2166136261;
       for (let i = 0; i < text.length; i += 1) hash = Math.imul(hash ^ text.charCodeAt(i), 16777619);
       return (hash >>> 0).toString(36);
