@@ -5313,7 +5313,9 @@
       return [
         // Bloom 1–3 and Measures 1–3 without the bloom outlines (Ariel, 11/28).
         ...(end ? [apart("Bloom 1"), apart("Bloom 2")] : []), held("Bloom 3", split, true),
-        held("Measure 1", split, true), held("Measure 2", split, true), held("Measure 3", split, true),
+        // Measure 3 (Ariel, 11/28): each couple split along the diagonal, F on the back side (upper
+        // left, away from the Honored Guests), so the lead's half points down-right ("deg:45").
+        held("Measure 1", split, true), held("Measure 2", split, true), held("Measure 3", () => "deg:45", true),
         ...frames,
       ];
     };
