@@ -1561,7 +1561,7 @@
       if (!match) return closePlayer();
       // Renamed parts: old links still open the part under its new id.
       // 11C · Send Out became 12 · Transition to the blooms (11/19).
-      const RENAMED = { "waltz-unfurling-concentric-rings": "waltz-getting-to-spiral", "waltz-line-send-out": "waltz-transition-to-blooms" };
+      const RENAMED = { "waltz-unfurling-concentric-rings": "waltz-getting-to-spiral", "waltz-line-send-out": "waltz-transition-to-blooms", "waltz-swirling-cascade": "waltz-flying-legs-cascade" };
       if (RENAMED[match[1]]) return location.replace(`#${RENAMED[match[1]]}`);
       const id = match[1];
       const story = stories.find((item) => item.id === id);

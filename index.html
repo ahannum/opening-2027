@@ -4982,7 +4982,7 @@
       // there. Their choreography is still to come.
       if (part === "horizontal") {
         const flowers = "Flower Blooming Diagonal";
-        const swirl = "Swirling Cascade";
+        const swirl = "Flying Legs Cascade";
         const named = (shot, title, subtitle) => ({ ...shot, annotation: { title, subtitle } });
         // Turned `tapes` along the line of dance (counterclockwise on the board, 22.5° a tape) about
         // the center, keeping its ring.
@@ -5329,11 +5329,11 @@
     // Measures 4–5, added 11/24, sit in between as 6b–6c, so swirl Measures 7–11 are Bombastic's 6–10).
     const SWIRL_FRAMES = 2;
     // 14's Start is 13's last frame (Ariel, 11/28), then its own Measure 1.
-    const swirlingCascadeSnapshots = () => {
+    const flyingLegsCascadeSnapshots = () => {
       const frames = xToLineSnapshots("horizontal").swirl.slice(0, SWIRL_FRAMES);
       const end = flowerBloomingSnapshots().at(-1);
       if (!end) return frames;
-      const start = { ...structuredClone(end), annotation: { title: "Swirling Cascade", subtitle: "Start" } };
+      const start = { ...structuredClone(end), annotation: { title: "Flying Legs Cascade", subtitle: "Start" } };
       return [start, ...frames.slice(1)];
     };
     const bombasticSnapshots = () => xToLineSnapshots("horizontal").swirl.slice(SWIRL_FRAMES).map((shot, index) => ({
@@ -5780,10 +5780,10 @@
         snapshots: flowerBloomingSnapshots,
       },
       {
-        id: "waltz-swirling-cascade",
+        id: "waltz-flying-legs-cascade",
         section: WALTZ,
-        name: "14 · Swirling Cascade",
-        snapshots: swirlingCascadeSnapshots,
+        name: "14 · Flying Legs Cascade",
+        snapshots: flyingLegsCascadeSnapshots,
       },
       {
         id: "waltz-bombastic",

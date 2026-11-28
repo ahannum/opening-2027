@@ -1775,18 +1775,18 @@
    ]
   },
   {
-   "id": "waltz-swirling-cascade",
-   "name": "14 · Swirling Cascade",
+   "id": "waltz-flying-legs-cascade",
+   "name": "14 · Flying Legs Cascade",
    "section": "Waltz",
    "fingerprint": "gvr1dp",
    "frames": [
     {
-     "src": "waltz-swirling-cascade/01.jpg",
+     "src": "waltz-flying-legs-cascade/01.jpg",
      "subtitle": "Start",
      "note": ""
     },
     {
-     "src": "waltz-swirling-cascade/02.jpg",
+     "src": "waltz-flying-legs-cascade/02.jpg",
      "subtitle": "Measure 1",
      "note": ""
     }
