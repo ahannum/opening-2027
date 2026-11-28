@@ -5336,8 +5336,9 @@
       const start = { ...structuredClone(end), annotation: { title: "Flying Legs Cascade", subtitle: "Start" } };
       return [start, ...frames.slice(1)];
     };
-    const bombasticSnapshots = () => xToLineSnapshots("horizontal").swirl.slice(SWIRL_FRAMES).map((shot, index) => ({
-      ...shot,
+    // Orphan 3 holds the Start positions (Ariel, 11/28).
+    const bombasticSnapshots = () => xToLineSnapshots("horizontal").swirl.slice(SWIRL_FRAMES).map((shot, index, all) => ({
+      ...(index === 1 ? structuredClone(all[0]) : shot),
       annotation: { title: "Theme 1: Bombastic", subtitle: index === 0 ? "Start" : index === 1 ? "Orphan 3" : `Measure ${index - 1}` },
     }));
     const bombasticSeed = () => xToLineSnapshots("horizontal").seed;
