@@ -1313,6 +1313,10 @@
       bloom2: "#e5583a",
       bloom3: "#a52c60",
       bloom4: "#4f0d6c",
+      // 14's three send-out groups, light green to teal to deep blue so they read apart (Ariel, 11/28).
+      sendOut1: "#7ccf6b",
+      sendOut2: "#1f9e89",
+      sendOut3: "#2c4fa3",
       // 12's Measure 7: the lower half of the diagonal that reorients (Ariel, 11/28).
       lowerDiagonal: "#3a5bd9",
       // Sixteen colors in order, red through violet, for showing when each couple goes in a cascade.
@@ -5367,7 +5371,7 @@
       const groups = [order.slice(0, 5), order.slice(5, 10), order.slice(10)];
       const sendOut = (sent) => (number) => {
         const group = groups.findIndex((g) => g.includes(number));
-        return group < sent ? `cascade${Math.round((group * 15) / 2) + 1}` : "neutral";
+        return group < sent ? `sendOut${group + 1}` : "neutral";
       };
       const cascade = (beats) => (number) => {
         const pair = Math.floor(order.indexOf(number) / 2);
