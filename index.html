@@ -5163,16 +5163,15 @@
             swirlRings(),
             // Bombastic Measures 4–5 (Ariel, 11/24) hold the Measure 3 spots. Measure 4: the couples on
             // the outside circle (amber and rose) turn F forward along the line of dance, L backing it;
-            // green and blue split north–south (flipped 11/28, below). Measure 5: the outside couples F backing the line of dance again; green
-            // and blue as in Measure 3. Bombastic Measures 6 and 7 follow (swirl "Measure 7" / "8").
-            (() => {
-              const shot = swirlRings("Measure 6b");
+            // green and blue split north–south (flipped 11/28, below). Measure 5: the same facings as Measure 4. Bombastic Measures 6 and 7 follow (swirl "Measure 7" / "8").
+            // Bombastic Measure 5 holds Measure 4's facings too (Ariel, 11/28).
+            ...["Measure 6b", "Measure 6c"].map((subtitle) => {
+              const shot = swirlRings(subtitle);
               // Green and blue flipped 180° (Ariel, 11/28): the lead's half south for green, north for blue.
               const look = { amber: "ccw", rose: "ccw", green: "south", blue: "north" };
               shot.items.forEach((item) => { item.facingMode = look[item.groupColor] ?? item.facingMode; });
               return shot;
-            })(),
-            swirlRings("Measure 6c"),
+            }),
             // "Measure 7" (Ariel, 11/23): amber and rose travel 1 tape along the line of dance
             // (counterclockwise) on the outside circle; green and blue spread onto the inside circle,
             // every other tape: green fills the north half and blue the south half (the tapes either
