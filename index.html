@@ -5336,6 +5336,8 @@
       const end = flowerBloomingSnapshots().at(-1);
       if (!end) return frames;
       const start = { ...structuredClone(end), annotation: { title: "Flying Legs Cascade", subtitle: "Start" } };
+      // No group outlines on it (Ariel, 11/28).
+      start.items.forEach((item) => { item.groupColor = "neutral"; });
       return [start, ...frames.slice(1)];
     };
     // Orphan 3 holds the Start positions (Ariel, 11/28).
