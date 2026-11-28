@@ -1866,65 +1866,60 @@
    "id": "waltz-bombastic",
    "name": "15 · Theme 1: Bombastic",
    "section": "Waltz",
-   "fingerprint": "1039o3z",
+   "fingerprint": "1vsy1gi",
    "frames": [
     {
      "src": "waltz-bombastic/01.jpg",
-     "subtitle": "Start",
-     "note": ""
-    },
-    {
-     "src": "waltz-bombastic/02.jpg",
      "subtitle": "Orphan 3",
      "note": ""
     },
     {
-     "src": "waltz-bombastic/03.jpg",
+     "src": "waltz-bombastic/02.jpg",
      "subtitle": "Measure 1",
      "note": ""
     },
     {
-     "src": "waltz-bombastic/04.jpg",
+     "src": "waltz-bombastic/03.jpg",
      "subtitle": "Measure 2",
      "note": ""
     },
     {
-     "src": "waltz-bombastic/05.jpg",
+     "src": "waltz-bombastic/04.jpg",
      "subtitle": "Measure 3",
      "note": ""
     },
     {
-     "src": "waltz-bombastic/06.jpg",
+     "src": "waltz-bombastic/05.jpg",
      "subtitle": "Measure 4",
      "note": ""
     },
     {
-     "src": "waltz-bombastic/07.jpg",
+     "src": "waltz-bombastic/06.jpg",
      "subtitle": "Measure 5",
      "note": ""
     },
     {
-     "src": "waltz-bombastic/08.jpg",
+     "src": "waltz-bombastic/07.jpg",
      "subtitle": "Measure 6",
      "note": ""
     },
     {
-     "src": "waltz-bombastic/09.jpg",
+     "src": "waltz-bombastic/08.jpg",
      "subtitle": "Measure 7",
      "note": ""
     },
     {
-     "src": "waltz-bombastic/10.jpg",
+     "src": "waltz-bombastic/09.jpg",
      "subtitle": "Measure 8",
      "note": ""
     },
     {
-     "src": "waltz-bombastic/11.jpg",
+     "src": "waltz-bombastic/10.jpg",
      "subtitle": "Measure 9",
      "note": ""
     },
     {
-     "src": "waltz-bombastic/12.jpg",
+     "src": "waltz-bombastic/11.jpg",
      "subtitle": "Measure 10",
      "note": ""
     }
