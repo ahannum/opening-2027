@@ -962,7 +962,9 @@
         const sy = dx * Math.sin(turn) + dy * Math.cos(turn);
         // Square to the Honored Guests (facing north, south, east or west, as in the X or the lines):
         // upright, even when the spot happens to sit on a ring.
-        const square = ["north", "south", "east", "west"].includes(piece.getAttribute("data-facing"));
+        // A frame can also keep every number upright (planner annotation `uprightNumbers`).
+        const square = shown.hasAttribute("data-upright-numbers")
+          || ["north", "south", "east", "west"].includes(piece.getAttribute("data-facing"));
         let tilt = 0;
         if (circle && !square && onRing(piece)) {
           // Degrees clockwise from straight down to the dancer: 0 bottom, 90 left, ±180 top, −90 right.

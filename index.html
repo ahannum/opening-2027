@@ -5316,7 +5316,9 @@
         ...(end ? [apart("Bloom 1"), apart("Bloom 2")] : []), held("Bloom 3", split, true),
         // Measure 3 (Ariel, 11/28): each couple split along the diagonal, F on the back side (upper
         // left, away from the Honored Guests), so the lead's half points down-right ("deg:45").
-        held("Measure 1", split, true), held("Measure 2", split, true), held("Measure 3", () => "deg:45", true),
+        held("Measure 1", split, true), held("Measure 2", split, true),
+        // Numbers upright on it in the phone player (Ariel, 11/28).
+        (() => { const shot = held("Measure 3", () => "deg:45", true); shot.annotation.uprightNumbers = true; return shot; })(),
         ...frames,
       ];
     };
@@ -5326,7 +5328,14 @@
     // them as one run (its "Measure N" is Bombastic's Measure N − 3 up to Measure 3; Bombastic's
     // Measures 4–5, added 11/24, sit in between as 6b–6c, so swirl Measures 7–11 are Bombastic's 6–10).
     const SWIRL_FRAMES = 2;
-    const swirlingCascadeSnapshots = () => xToLineSnapshots("horizontal").swirl.slice(0, SWIRL_FRAMES);
+    // 14's Start is 13's last frame (Ariel, 11/28), then its own Measure 1.
+    const swirlingCascadeSnapshots = () => {
+      const frames = xToLineSnapshots("horizontal").swirl.slice(0, SWIRL_FRAMES);
+      const end = flowerBloomingSnapshots().at(-1);
+      if (!end) return frames;
+      const start = { ...structuredClone(end), annotation: { title: "Swirling Cascade", subtitle: "Start" } };
+      return [start, ...frames.slice(1)];
+    };
     const bombasticSnapshots = () => xToLineSnapshots("horizontal").swirl.slice(SWIRL_FRAMES).map((shot, index) => ({
       ...shot,
       annotation: { title: "Theme 1: Bombastic", subtitle: index === 0 ? "Start" : index === 1 ? "Orphan 3" : `Measure ${index - 1}` },
@@ -5852,7 +5861,9 @@
           piece.classList.remove("selected", "active", "dragging");
           piece.removeAttribute("tabindex");
         });
-        const { subtitle = "", note = "", noArrows = false } = snapshot.annotation || {};
+        const { subtitle = "", note = "", noArrows = false, uprightNumbers = false } = snapshot.annotation || {};
+        // `uprightNumbers`: the phone player keeps every number upright on this frame, even on a ring.
+        if (uprightNumbers) clone.setAttribute("data-upright-numbers", "");
         return { svg: clone.outerHTML, title: preset.name, subtitle, note, ...(noArrows ? { noArrows } : {}) };
       });
     }
