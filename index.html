@@ -5160,7 +5160,14 @@
             })(),
             swirlPeel("Measure 4", 1),
             swirlPeel("Measure 5", 2),
-            swirlRings(),
+            // Bombastic Measure 3: green and blue face as in Measure 4 (Ariel, 11/28), the lead's half
+            // south for green, north for blue. (swirlRings' own facings still feed Measures 1–2.)
+            (() => {
+              const shot = swirlRings();
+              const look = { green: "south", blue: "north" };
+              shot.items.forEach((item) => { item.facingMode = look[item.groupColor] ?? item.facingMode; });
+              return shot;
+            })(),
             // Bombastic Measures 4–5 (Ariel, 11/24) hold the Measure 3 spots. Measure 4: the couples on
             // the outside circle (amber and rose) turn F forward along the line of dance, L backing it;
             // green and blue split north–south (flipped 11/28, below). Measure 5: the same facings as Measure 4. Bombastic Measures 6 and 7 follow (swirl "Measure 7" / "8").
@@ -5199,6 +5206,9 @@
               shot.items.forEach((item) => { item.facingMode = flipped[item.facingMode] ?? item.facingMode; });
               // Except couple 1 (Ariel, 11/23): F backing the line of dance.
               shot.items.find((item) => item.number === 1).facingMode = "cw";
+              // The inside circle (green and blue) F backing the line of dance too (Ariel, 11/28);
+              // Bombastic Measures 7–10 carry it on.
+              shot.items.forEach((item) => { if (item.groupColor === "green" || item.groupColor === "blue") item.facingMode = "cw"; });
               // "Measure 8" (Ariel, 11/23), the next measure: everyone travels along the line of dance on
               // their own circle, 1 tape on the outside, 2 on the inside (green and blue).
               const next = named({ ...structuredClone(shot), items: shot.items.map((item) => ({ ...item, ...turnLod(item, item.groupColor === "green" || item.groupColor === "blue" ? 2 : 1) })) }, swirl, "Measure 8");
