@@ -5309,7 +5309,8 @@
       const split = () => "east";
       // Bloom 1 and 2 hold 12's Measure 8 split (L and F apart on two diagonals) (Ariel, 11/28).
       const end = lineSendOutSnapshots().at(-1);
-      const apart = (subtitle) => ({ ...structuredClone(end), annotation: { ...diagonal.annotation, subtitle } });
+      // No travel arrows on them (Ariel, 11/28).
+      const apart = (subtitle) => ({ ...structuredClone(end), annotation: { ...diagonal.annotation, subtitle, noArrows: true } });
       return [
         // Bloom 1–3 and Measures 1–3 without the bloom outlines (Ariel, 11/28).
         ...(end ? [apart("Bloom 1"), apart("Bloom 2")] : []), held("Bloom 3", split, true),
