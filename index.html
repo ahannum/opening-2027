@@ -5338,7 +5338,47 @@
       const start = { ...structuredClone(end), annotation: { title: "Flying Legs Cascade", subtitle: "Start" } };
       // No group outlines on it (Ariel, 11/28).
       start.items.forEach((item) => { item.groupColor = "neutral"; });
-      return [start, ...frames.slice(1)];
+      // Ariel, 11/28: Measure 1 holds the Start. Measure 2 turns every couple 180° (left side L
+      // toward the Honored Guests, right side F). Measure 3 Beat 123 is the old Measure 1 (every
+      // other couple from the left end F toward the Honored Guests), and the rest keep its facings,
+      // only colored for who goes when, as in the other cascades (cascade colors, red to violet,
+      // staying colored): the send out by groups of 5, 5 and 6 from the left on Measure 3 Beat 456,
+      // Measure 4 Beat 123 and Measure 4 Beat 456; then the cascade, two couples a beat left to
+      // right (1 and 13, then 14 and 10, …) through Measure 5 and Measure 6 Beats 1–2, and Measure 6
+      // Beats 3–6 the same spots, no colors.
+      const FLIP = { in: "out", out: "in", cw: "ccw", ccw: "cw", north: "south", south: "north", east: "west", west: "east" };
+      const flipFacing = (mode) => FLIP[mode] || (/^deg:/.test(mode) ? `deg:${(Number(mode.slice(4)) + 180) % 360}` : mode);
+      const title = "Flying Legs Cascade";
+      const as = (shot, subtitle, color = () => "neutral") => ({
+        ...structuredClone(shot), annotation: { title, subtitle },
+        items: shot.items.map((item) => ({ ...structuredClone(item), groupColor: color(item.number) })),
+      });
+      const line = frames[1];
+      const order = [...line.items].sort((a, b) => a.x - b.x).map((item) => item.number);
+      const groups = [order.slice(0, 5), order.slice(5, 10), order.slice(10)];
+      const sendOut = (sent) => (number) => {
+        const group = groups.findIndex((g) => g.includes(number));
+        return group < sent ? `cascade${Math.round((group * 15) / 2) + 1}` : "neutral";
+      };
+      const cascade = (beats) => (number) => {
+        const pair = Math.floor(order.indexOf(number) / 2);
+        return pair < beats ? `cascade${Math.round((pair * 15) / 7) + 1}` : "neutral";
+      };
+      const turned = as(start, "Measure 2");
+      turned.items.forEach((item) => { item.facingMode = flipFacing(item.facingMode); });
+      return [
+        start,
+        as(start, "Measure 1"),
+        turned,
+        as(line, "Measure 3 Beat 123"),
+        as(line, "Measure 3 Beat 456", sendOut(1)),
+        as(line, "Measure 4 Beat 123", sendOut(2)),
+        as(line, "Measure 4 Beat 456", sendOut(3)),
+        ...Array.from({ length: 6 }, (_, beat) => as(line, `Measure 5 Beat ${beat + 1}`, cascade(beat + 1))),
+        as(line, "Measure 6 Beat 1", cascade(7)),
+        as(line, "Measure 6 Beat 2", cascade(8)),
+        as(line, "Measure 6 Beat 3456"),
+      ];
     };
     // Orphan 3 holds the Start positions (Ariel, 11/28).
     const bombasticSnapshots = () => xToLineSnapshots("horizontal").swirl.slice(SWIRL_FRAMES).map((shot, index, all) => ({
