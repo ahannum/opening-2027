@@ -5395,8 +5395,10 @@
     };
     // No Start frame (Ariel, 11/28): it opens on Orphan 3, in the old Start positions (the swirl's
     // outlined line), and the swirl's own Orphan 3 frame is dropped.
+    // No group colors from Measure 7 on (Ariel, 11/28).
     const bombasticSnapshots = () => xToLineSnapshots("horizontal").swirl.slice(SWIRL_FRAMES).filter((_, index) => index !== 1).map((shot, index) => ({
       ...shot,
+      ...(index >= 7 ? { items: shot.items.map((item) => ({ ...item, groupColor: "neutral" })) } : {}),
       annotation: { title: "Theme 1: Bombastic", subtitle: index === 0 ? "Orphan 3" : `Measure ${index}` },
     }));
     const bombasticSeed = () => xToLineSnapshots("horizontal").seed;
