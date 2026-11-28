@@ -1778,7 +1778,7 @@
    "id": "waltz-flying-legs-cascade",
    "name": "14 · Flying Legs Cascade",
    "section": "Waltz",
-   "fingerprint": "e4nlne",
+   "fingerprint": "rqlp66",
    "frames": [
     {
      "src": "waltz-flying-legs-cascade/01.jpg",
@@ -1788,6 +1788,76 @@
     {
      "src": "waltz-flying-legs-cascade/02.jpg",
      "subtitle": "Measure 1",
+     "note": ""
+    },
+    {
+     "src": "waltz-flying-legs-cascade/03.jpg",
+     "subtitle": "Measure 2",
+     "note": ""
+    },
+    {
+     "src": "waltz-flying-legs-cascade/04.jpg",
+     "subtitle": "Measure 3 Beat 123",
+     "note": ""
+    },
+    {
+     "src": "waltz-flying-legs-cascade/05.jpg",
+     "subtitle": "Measure 3 Beat 456",
+     "note": ""
+    },
+    {
+     "src": "waltz-flying-legs-cascade/06.jpg",
+     "subtitle": "Measure 4 Beat 123",
+     "note": ""
+    },
+    {
+     "src": "waltz-flying-legs-cascade/07.jpg",
+     "subtitle": "Measure 4 Beat 456",
+     "note": ""
+    },
+    {
+     "src": "waltz-flying-legs-cascade/08.jpg",
+     "subtitle": "Measure 5 Beat 1",
+     "note": ""
+    },
+    {
+     "src": "waltz-flying-legs-cascade/09.jpg",
+     "subtitle": "Measure 5 Beat 2",
+     "note": ""
+    },
+    {
+     "src": "waltz-flying-legs-cascade/10.jpg",
+     "subtitle": "Measure 5 Beat 3",
+     "note": ""
+    },
+    {
+     "src": "waltz-flying-legs-cascade/11.jpg",
+     "subtitle": "Measure 5 Beat 4",
+     "note": ""
+    },
+    {
+     "src": "waltz-flying-legs-cascade/12.jpg",
+     "subtitle": "Measure 5 Beat 5",
+     "note": ""
+    },
+    {
+     "src": "waltz-flying-legs-cascade/13.jpg",
+     "subtitle": "Measure 5 Beat 6",
+     "note": ""
+    },
+    {
+     "src": "waltz-flying-legs-cascade/14.jpg",
+     "subtitle": "Measure 6 Beat 1",
+     "note": ""
+    },
+    {
+     "src": "waltz-flying-legs-cascade/15.jpg",
+     "subtitle": "Measure 6 Beat 2",
+     "note": ""
+    },
+    {
+     "src": "waltz-flying-legs-cascade/16.jpg",
+     "subtitle": "Measure 6 Beat 3456",
      "note": ""
     }
    ]
