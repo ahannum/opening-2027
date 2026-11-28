@@ -5057,7 +5057,9 @@
               const i = side.order.indexOf(item.number);
               // Still in the line: the Measure 3 line facings (amber east, rose west). On the circle:
               // F backing the line of dance, from swirlRings.
-              if (i >= step) Object.assign(item, slots[side.slots[i - step]], { facingMode: item.groupColor === "amber" ? "east" : "west" });
+              // The couple just stepped onto the end tape (14 and 2 on Bombastic Measure 1, 15 and 3
+              // on Measure 2) is on the outside circle too: F backing the line of dance (Ariel, 11/28).
+              if (i >= step) Object.assign(item, slots[side.slots[i - step]], { facingMode: i === step ? "cw" : item.groupColor === "amber" ? "east" : "west" });
               else {
                 const angle = ((side.endTape - (step - i)) * Math.PI) / 8;
                 item.x = fix(CENTER.x + OUTER_RADIUS * Math.cos(angle));
