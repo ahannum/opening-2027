@@ -5086,7 +5086,8 @@
             } else {
               // Stepped right off the line (green behind, blue in front) so amber and rose can
               // shift past, sliding across toward their row spots; the rows close in at Measure 6.
-              item.x = fix(lerp(item.x, to.x, step / 3));
+              // A bit more ground each measure along the same path (Ariel, 11/28): 5/12, then 5/6.
+              item.x = fix(lerp(item.x, to.x, (step * 5) / 12));
               item.y = fix(CENTER.y + Math.sign(to.y - CENTER.y) * PIECE_RADIUS * 2.3);
             }
           });
