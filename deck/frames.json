@@ -5,7 +5,7 @@
    "id": "intro-circle",
    "name": "1 · Intro Theme 1: circle → inside circle",
    "section": "Polka",
-   "fingerprint": "oyekju",
+   "fingerprint": "nxrh1s",
    "frames": [
     {
      "src": "intro-circle/01.jpg",
@@ -38,7 +38,7 @@
    "id": "intro-two-lines",
    "name": "2 · Theme 1 variation: 2 lines",
    "section": "Polka",
-   "fingerprint": "p2dla6",
+   "fingerprint": "catrvo",
    "frames": [
     {
      "src": "intro-two-lines/01.jpg",
@@ -166,7 +166,7 @@
    "id": "intro-brass-x",
    "name": "3 · Big brass X",
    "section": "Polka",
-   "fingerprint": "z9bqnv",
+   "fingerprint": "1ck53bt",
    "frames": [
     {
      "src": "intro-brass-x/01.jpg",
@@ -199,7 +199,7 @@
    "id": "intro-x-to-circle",
    "name": "4 · From X to circle",
    "section": "Polka",
-   "fingerprint": "1cx1cim",
+   "fingerprint": "y85ddw",
    "frames": [
     {
      "src": "intro-x-to-circle/01.jpg",
@@ -232,7 +232,7 @@
    "id": "hearts-adrift",
    "name": "5 · Hearts adrift",
    "section": "Polka",
-   "fingerprint": "rhs55e",
+   "fingerprint": "pl2ok8",
    "frames": [
     {
      "src": "hearts-adrift/01.jpg",
@@ -325,7 +325,7 @@
    "id": "hearts-adrift-to-line",
    "name": "6 · Hearts adrift → turn cascade",
    "section": "Polka",
-   "fingerprint": "14y1rxf",
+   "fingerprint": "1c6vf29",
    "frames": [
     {
      "src": "hearts-adrift-to-line/01.jpg",
@@ -383,7 +383,7 @@
    "id": "turn-cascade",
    "name": "7 · Turn cascade",
    "section": "Polka",
-   "fingerprint": "giynpu",
+   "fingerprint": "11m4x20",
    "frames": [
     {
      "src": "turn-cascade/01.jpg",
@@ -401,7 +401,7 @@
    "id": "line-x-grid-prep",
    "name": "8 · Line → X → grid prep",
    "section": "Polka",
-   "fingerprint": "1uqv0ry",
+   "fingerprint": "f615v8",
    "frames": [
     {
      "src": "line-x-grid-prep/01.jpg",
@@ -459,7 +459,7 @@
    "id": "triumphant-crossing",
    "name": "9 · Triumphant grid crossing",
    "section": "Polka",
-   "fingerprint": "b9fmjt",
+   "fingerprint": "7dg4df",
    "frames": [
     {
      "src": "triumphant-crossing/01.jpg",
@@ -567,7 +567,7 @@
    "id": "block-to-pyramid",
    "name": "10 · 4×4 grid cascades → unfurling pyramid",
    "section": "Polka",
-   "fingerprint": "bluer6",
+   "fingerprint": "zplvnc",
    "frames": [
     {
      "src": "block-to-pyramid/01.jpg",
@@ -590,7 +590,7 @@
    "id": "unfurling-pyramid-v2",
    "name": "11 · Unfurling pyramid",
    "section": "Polka",
-   "fingerprint": "rtb5sd",
+   "fingerprint": "1bzugbr",
    "frames": [
     {
      "src": "unfurling-pyramid-v2/01.jpg",
@@ -623,7 +623,7 @@
    "id": "pyramid-to-v",
    "name": "11 · Unfurling pyramid → gallop to V",
    "section": "Polka",
-   "fingerprint": "1m4fg23",
+   "fingerprint": "1ko9wjt",
    "frames": [
     {
      "src": "pyramid-to-v/01.jpg",
@@ -651,7 +651,7 @@
    "id": "final-v",
    "name": "12 · V finale",
    "section": "Polka",
-   "fingerprint": "lguqxv",
+   "fingerprint": "1ty4z7l",
    "frames": [
     {
      "src": "final-v/01.jpg",
@@ -744,7 +744,7 @@
    "id": "waltz-intro",
    "name": "1 · Introduction",
    "section": "Waltz",
-   "fingerprint": "1vfgno1",
+   "fingerprint": "17q97fv",
    "frames": [
     {
      "src": "waltz-intro/01.jpg",
@@ -787,7 +787,7 @@
    "id": "waltz-contraction-expansion",
    "name": "2 · Theme 2: Contraction and Expansion",
    "section": "Waltz",
-   "fingerprint": "1sgkzm9",
+   "fingerprint": "1snfr6z",
    "frames": [
     {
      "src": "waltz-contraction-expansion/01.jpg",
@@ -840,7 +840,7 @@
    "id": "waltz-theme-1",
    "name": "3 · Theme 1: Solo Strings",
    "section": "Waltz",
-   "fingerprint": "4ocei",
+   "fingerprint": "1orf5g0",
    "frames": [
     {
      "src": "waltz-theme-1/01.jpg",
@@ -878,7 +878,7 @@
    "id": "waltz-follows-escape",
    "name": "4 · Hijinks Skit",
    "section": "Waltz",
-   "fingerprint": "mgor1",
+   "fingerprint": "15d2y5j",
    "frames": [
     {
      "src": "waltz-follows-escape/01.jpg",
@@ -926,7 +926,7 @@
    "id": "waltz-turning-gears",
    "name": "5 · Theme 2: Turning Gears",
    "section": "Waltz",
-   "fingerprint": "128p5cd",
+   "fingerprint": "r7em3r",
    "frames": [
     {
      "src": "waltz-turning-gears/01.jpg",
@@ -974,7 +974,7 @@
    "id": "waltz-big-strings",
    "name": "6 · Theme 1: Big Strings",
    "section": "Waltz",
-   "fingerprint": "16qrgkk",
+   "fingerprint": "10p49la",
    "frames": [
     {
      "src": "waltz-big-strings/01.jpg",
@@ -1022,7 +1022,7 @@
    "id": "waltz-box-skit",
    "name": "7 · Box Skit",
    "section": "Waltz",
-   "fingerprint": "lmjel9",
+   "fingerprint": "ds1m53",
    "frames": [
     {
      "src": "waltz-box-skit/01.jpg",
@@ -1105,7 +1105,7 @@
    "id": "waltz-happy-transition-in",
    "name": "8A · Hide and Seek: Part 1",
    "section": "Waltz",
-   "fingerprint": "1dbl47b",
+   "fingerprint": "12vbblh",
    "frames": [
     {
      "src": "waltz-happy-transition-in/01.jpg",
@@ -1188,7 +1188,7 @@
    "id": "waltz-happy-section",
    "name": "8B · Hide and Seek: Part 2",
    "section": "Waltz",
-   "fingerprint": "ousfhe",
+   "fingerprint": "1m4zhc8",
    "frames": [
     {
      "src": "waltz-happy-section/01.jpg",
@@ -1246,7 +1246,7 @@
    "id": "waltz-happy-to-peaceful",
    "name": "8C · Hide and Seek: Part 3",
    "section": "Waltz",
-   "fingerprint": "1dlljse",
+   "fingerprint": "vc6378",
    "frames": [
     {
      "src": "waltz-happy-to-peaceful/01.jpg",
@@ -1299,7 +1299,7 @@
    "id": "waltz-peaceful-frolicking",
    "name": "9 · Theme 1: Peaceful Frolicking",
    "section": "Waltz",
-   "fingerprint": "tzi264",
+   "fingerprint": "gpjfmu",
    "frames": [
     {
      "src": "waltz-peaceful-frolicking/01.jpg",
@@ -1392,7 +1392,7 @@
    "id": "waltz-getting-to-spiral",
    "name": "10A · Unfurling Spiral: Part 1 – Getting to Spiral",
    "section": "Waltz",
-   "fingerprint": "nxzt9y",
+   "fingerprint": "vwya3g",
    "frames": [
     {
      "src": "waltz-getting-to-spiral/01.jpg",
@@ -1440,7 +1440,7 @@
    "id": "waltz-unfurling-spiral",
    "name": "10B · Unfurling Spiral: Part 2 – Unfurling",
    "section": "Waltz",
-   "fingerprint": "17kg93p",
+   "fingerprint": "1938oj3",
    "frames": [
     {
      "src": "waltz-unfurling-spiral/01.jpg",
@@ -1483,7 +1483,7 @@
    "id": "waltz-spiral-to-x",
    "name": "10C · Unfurling Spiral: Part 3 – Spiral → X",
    "section": "Waltz",
-   "fingerprint": "y46k7f",
+   "fingerprint": "1nca8y1",
    "frames": [
     {
      "src": "waltz-spiral-to-x/01.jpg",
@@ -1536,7 +1536,7 @@
    "id": "waltz-x-to-line",
    "name": "11A · Cascade Vertical Line: X → |",
    "section": "Waltz",
-   "fingerprint": "1dtgv8h",
+   "fingerprint": "1dvkb4r",
    "frames": [
     {
      "src": "waltz-x-to-line/01.jpg",
@@ -1584,7 +1584,7 @@
    "id": "waltz-line-cascade",
    "name": "11B · Cascade Vertical Line: Cascade",
    "section": "Waltz",
-   "fingerprint": "isj7oq",
+   "fingerprint": "hhrd4g",
    "frames": [
     {
      "src": "waltz-line-cascade/01.jpg",
@@ -1662,7 +1662,7 @@
    "id": "waltz-transition-to-blooms",
    "name": "12 · Transition to the blooms",
    "section": "Waltz",
-   "fingerprint": "72zbjl",
+   "fingerprint": "1mhn93f",
    "frames": [
     {
      "src": "waltz-transition-to-blooms/01.jpg",
@@ -1715,7 +1715,7 @@
    "id": "waltz-flower-blooming",
    "name": "13 · Flower Blooming Diagonal",
    "section": "Waltz",
-   "fingerprint": "1r418iy",
+   "fingerprint": "2iansg",
    "frames": [
     {
      "src": "waltz-flower-blooming/01.jpg",
@@ -1778,7 +1778,7 @@
    "id": "waltz-flying-legs-cascade",
    "name": "14 · Flying Legs Cascade",
    "section": "Waltz",
-   "fingerprint": "1yw2m3g",
+   "fingerprint": "1bgcc7a",
    "frames": [
     {
      "src": "waltz-flying-legs-cascade/01.jpg",
@@ -1866,7 +1866,7 @@
    "id": "waltz-bombastic",
    "name": "15 · Theme 1: Bombastic",
    "section": "Waltz",
-   "fingerprint": "1lvvzrg",
+   "fingerprint": "6u8eea",
    "frames": [
     {
      "src": "waltz-bombastic/01.jpg",
@@ -1929,7 +1929,7 @@
    "id": "waltz-strings-descent",
    "name": "16 · Strings Descent",
    "section": "Waltz",
-   "fingerprint": "1617nxk",
+   "fingerprint": "721ek2",
    "frames": [
     {
      "src": "waltz-strings-descent/01.jpg",
@@ -1942,7 +1942,7 @@
    "id": "waltz-finale-1",
    "name": "17 · Finale I",
    "section": "Waltz",
-   "fingerprint": "12miz7z",
+   "fingerprint": "x48sil",
    "frames": [
     {
      "src": "waltz-finale-1/01.jpg",
@@ -1955,7 +1955,7 @@
    "id": "waltz-epilogue",
    "name": "18 · Epilogue",
    "section": "Waltz",
-   "fingerprint": "8zs5eq",
+   "fingerprint": "12pk3ns",
    "frames": [
     {
      "src": "waltz-epilogue/01.jpg",
