@@ -1536,7 +1536,7 @@
    "id": "waltz-x-to-line",
    "name": "11A · Vertical Line Cascade: X → |",
    "section": "Waltz",
-   "fingerprint": "1dvkb4r",
+   "fingerprint": "144wnej",
    "frames": [
     {
      "src": "waltz-x-to-line/01.jpg",
@@ -1584,7 +1584,7 @@
    "id": "waltz-line-cascade",
    "name": "11B · Vertical Line Cascade: Sweeps",
    "section": "Waltz",
-   "fingerprint": "hhrd4g",
+   "fingerprint": "1j40yxp",
    "frames": [
     {
      "src": "waltz-line-cascade/01.jpg",
@@ -1715,60 +1715,140 @@
    "id": "waltz-flower-blooming",
    "name": "13 · Diagonal Line Cascade: Blooms",
    "section": "Waltz",
-   "fingerprint": "2iansg",
+   "fingerprint": "1emk4de",
    "frames": [
     {
      "src": "waltz-flower-blooming/01.jpg",
-     "subtitle": "Bloom 1",
+     "subtitle": "Bloom 1 Count 1 (1)",
      "note": ""
     },
     {
      "src": "waltz-flower-blooming/02.jpg",
-     "subtitle": "Bloom 2",
+     "subtitle": "Bloom 1 Count 2 (2)",
      "note": ""
     },
     {
      "src": "waltz-flower-blooming/03.jpg",
-     "subtitle": "Bloom 3",
+     "subtitle": "Bloom 1 Count 3 (3)",
      "note": ""
     },
     {
      "src": "waltz-flower-blooming/04.jpg",
-     "subtitle": "Measure 1",
+     "subtitle": "Bloom 1 Count 4 (4)",
      "note": ""
     },
     {
      "src": "waltz-flower-blooming/05.jpg",
-     "subtitle": "Measure 2",
+     "subtitle": "Bloom 1 Count 5 (5)",
      "note": ""
     },
     {
      "src": "waltz-flower-blooming/06.jpg",
-     "subtitle": "Measure 3",
+     "subtitle": "Bloom 1 Count 6 (6)",
      "note": ""
     },
     {
      "src": "waltz-flower-blooming/07.jpg",
-     "subtitle": "Measure 4",
+     "subtitle": "Bloom 1 Count 7 (1)",
      "note": ""
     },
     {
      "src": "waltz-flower-blooming/08.jpg",
-     "subtitle": "Measure 5 Beat 123",
+     "subtitle": "Bloom 1 Count 8 (2)",
      "note": ""
     },
     {
      "src": "waltz-flower-blooming/09.jpg",
-     "subtitle": "Measure 5 Beat 456",
+     "subtitle": "Bloom 1 Count 9 (3)",
      "note": ""
     },
     {
      "src": "waltz-flower-blooming/10.jpg",
-     "subtitle": "Measure 6 Beat 123",
+     "subtitle": "Bloom 2 Count 1 (1)",
      "note": ""
     },
     {
      "src": "waltz-flower-blooming/11.jpg",
+     "subtitle": "Bloom 2 Count 2 (2)",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/12.jpg",
+     "subtitle": "Bloom 2 Count 3 (3)",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/13.jpg",
+     "subtitle": "Bloom 2 Count 4 (4)",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/14.jpg",
+     "subtitle": "Bloom 2 Count 5 (5)",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/15.jpg",
+     "subtitle": "Bloom 2 Count 6 (6)",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/16.jpg",
+     "subtitle": "Bloom 2 Count 7 (1)",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/17.jpg",
+     "subtitle": "Bloom 2 Count 8 (2)",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/18.jpg",
+     "subtitle": "Bloom 2 Count 9 (3)",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/19.jpg",
+     "subtitle": "Bloom 3",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/20.jpg",
+     "subtitle": "Measure 1",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/21.jpg",
+     "subtitle": "Measure 2",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/22.jpg",
+     "subtitle": "Measure 3",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/23.jpg",
+     "subtitle": "Measure 4",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/24.jpg",
+     "subtitle": "Measure 5 Beat 123",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/25.jpg",
+     "subtitle": "Measure 5 Beat 456",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/26.jpg",
+     "subtitle": "Measure 6 Beat 123",
+     "note": ""
+    },
+    {
+     "src": "waltz-flower-blooming/27.jpg",
      "subtitle": "Measure 6 Beat 456",
      "note": ""
     }
@@ -1778,7 +1858,7 @@
    "id": "waltz-flying-legs-cascade",
    "name": "14 · Horizontal Line Cascade: Flying Legs",
    "section": "Waltz",
-   "fingerprint": "1bgcc7a",
+   "fingerprint": "pg867k",
    "frames": [
     {
      "src": "waltz-flying-legs-cascade/01.jpg",
