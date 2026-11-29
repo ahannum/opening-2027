@@ -5460,8 +5460,12 @@
         followsLeft("Measure 6 Beat 456"),
       ];
     };
-    // Sections 17–18 are seeded with 15's Start, the horizontal line (Ariel, 11/19); their
+    // Section 17, Finale I, starts where Strings Descent ends (its last frame, Ariel, 11/28); its
     // choreography is still to come.
+    const finaleOneSnapshots = () => stringsDescentSnapshots().slice(-1)
+      .map((shot) => ({ ...structuredClone(shot), annotation: { title: "Finale I", subtitle: "Start" } }));
+    // Section 18 is seeded with 15's Start, the horizontal line (Ariel, 11/19); its choreography is
+    // still to come.
     const seededFromBombastic = (title) => () => bombasticSeed().slice(0, 1)
       .map((shot) => ({ ...structuredClone(shot), annotation: { title, subtitle: "Start" } }));
     // Waltz section 11B, Cascade (Ariel, 11/16): 3 measures in the vertical line, counted in 6. The
@@ -5917,7 +5921,7 @@
         id: "waltz-finale-1",
         section: WALTZ,
         name: "17 · Finale I",
-        snapshots: seededFromBombastic("Finale I"),
+        snapshots: finaleOneSnapshots,
       },
       {
         id: "waltz-epilogue",
