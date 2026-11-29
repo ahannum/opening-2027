@@ -4990,8 +4990,8 @@
       // diagonal and turns 2 more tapes onto the horizontal line, ends still on the circle; 14 starts
       // there. Their choreography is still to come.
       if (part === "horizontal") {
-        const flowers = "Diagonal Line Cascade: Blooms";
-        const swirl = "Horizontal Line Cascade: Flying Legs";
+        const flowers = "Diagonal Line Cascade: Reaches";
+        const swirl = "Horizontal Line Cascade: Turn";
         const named = (shot, title, subtitle) => ({ ...shot, annotation: { title, subtitle } });
         // Turned `tapes` along the line of dance (counterclockwise on the board, 22.5° a tape) about
         // the center, keeping its ring.
@@ -5392,7 +5392,7 @@
       const frames = xToLineSnapshots("horizontal").swirl.slice(0, SWIRL_FRAMES);
       const end = flowerBloomingSnapshots().at(-1);
       if (!end) return frames;
-      const start = { ...structuredClone(end), annotation: { title: "Horizontal Line Cascade: Flying Legs", subtitle: "Start" } };
+      const start = { ...structuredClone(end), annotation: { title: "Horizontal Line Cascade: Turn", subtitle: "Start" } };
       // No group outlines on it (Ariel, 11/28).
       start.items.forEach((item) => { item.groupColor = "neutral"; });
       // Ariel, 11/28: Measure 1 holds the Start. Measure 2 turns every couple 180° (left side L
@@ -5405,7 +5405,7 @@
       // Beats 3–6 the same spots, no colors.
       const FLIP = { in: "out", out: "in", cw: "ccw", ccw: "cw", north: "south", south: "north", east: "west", west: "east" };
       const flipFacing = (mode) => FLIP[mode] || (/^deg:/.test(mode) ? `deg:${(Number(mode.slice(4)) + 180) % 360}` : mode);
-      const title = "Horizontal Line Cascade: Flying Legs";
+      const title = "Horizontal Line Cascade: Turn";
       const as = (shot, subtitle, color = () => "neutral") => ({
         ...structuredClone(shot), annotation: { title, subtitle },
         items: shot.items.map((item) => ({ ...structuredClone(item), groupColor: color(item.number) })),
@@ -5495,7 +5495,7 @@
     // each colored in cascade order on its beat and staying colored; the back 4 couples go together
     // as one group on Measure 3. What each couple does on its beat is still to come.
     function lineCascadeSnapshots() {
-      const title = "Vertical Line Cascade: Sweeps";
+      const title = "Vertical Line Cascade: Arm Sweeps";
       const last = xToLineSnapshots().at(-1);
       if (!last) return [];
       // 11A ends single file, L and F apart; here each couple is drawn as one piece again, midway
@@ -5906,7 +5906,7 @@
       {
         id: "waltz-line-cascade",
         section: WALTZ,
-        name: "11B · Vertical Line Cascade: Sweeps",
+        name: "11B · Vertical Line Cascade: Arm Sweeps",
         snapshots: lineCascadeSnapshots,
       },
       {
@@ -5918,13 +5918,13 @@
       {
         id: "waltz-flower-blooming",
         section: WALTZ,
-        name: "13 · Diagonal Line Cascade: Blooms",
+        name: "13 · Diagonal Line Cascade: Reaches",
         snapshots: flowerBloomingSnapshots,
       },
       {
         id: "waltz-flying-legs-cascade",
         section: WALTZ,
-        name: "14 · Horizontal Line Cascade: Flying Legs",
+        name: "14 · Horizontal Line Cascade: Turn",
         snapshots: flyingLegsCascadeSnapshots,
       },
       {

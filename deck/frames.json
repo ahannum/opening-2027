@@ -1582,7 +1582,7 @@
   },
   {
    "id": "waltz-line-cascade",
-   "name": "11B · Vertical Line Cascade: Sweeps",
+   "name": "11B · Vertical Line Cascade: Arm Sweeps",
    "section": "Waltz",
    "fingerprint": "1j40yxp",
    "frames": [
@@ -1713,7 +1713,7 @@
   },
   {
    "id": "waltz-flower-blooming",
-   "name": "13 · Diagonal Line Cascade: Blooms",
+   "name": "13 · Diagonal Line Cascade: Reaches",
    "section": "Waltz",
    "fingerprint": "1emk4de",
    "frames": [
@@ -1856,7 +1856,7 @@
   },
   {
    "id": "waltz-flying-legs-cascade",
-   "name": "14 · Horizontal Line Cascade: Flying Legs",
+   "name": "14 · Horizontal Line Cascade: Turn",
    "section": "Waltz",
    "fingerprint": "pg867k",
    "frames": [
