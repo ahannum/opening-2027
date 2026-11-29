@@ -4915,7 +4915,7 @@
     // the middle (halfway, then there; no hold in it). Measure 4 puts everyone in one straight
     // vertical line (F in front of L), Measures 5–6 separate L and F side by side (then swap sides)
     // and Measure 7 gallops back into that single-file line, F in front of L (11/17).
-    // Section 12, Transition to the blooms (`bloomsTransitionSnapshots`, Ariel, 11/16), starts from
+    // Section 12, Transition to Diagonal Line Cascade (`bloomsTransitionSnapshots`, Ariel, 11/16), starts from
     // that line: Measures 1 and 2 waltz it 1 tape clockwise each (22.5°), onto the diagonal from the
     // front left (nearest the Honored Guests) to the back right, and Measure 3 holds. The line keeps
     // the same length as it turns, so its end couples stay on the circle (Ariel, 11/16). In the line, the two upper arms of the X fill the top half and the two lower
@@ -5271,7 +5271,7 @@
         };
       }
       if (part === "blooms") {
-        const blooms = "Transition to the blooms";
+        const blooms = "Transition to Diagonal Line Cascade";
         const line = frame("Start", 1, 0, FIT, forwardLook);
         line.annotation.title = blooms;
         return [
@@ -5540,7 +5540,7 @@
       ];
     }
 
-    // Waltz section 12, Transition to the blooms: the send out (Ariel, 11/18; it was 11C until 11/19,
+    // Waltz section 12, Transition to Diagonal Line Cascade: the send out (Ariel, 11/18; it was 11C until 11/19,
     // when Ariel made it section 12). Starts where 11B ends.
     // Measure 1 is the Bom from 11B. Measure 2: up on 1–3, and on 4–6 F turns out to a send out,
     // every other F to the opposite side down the line, front to back from the Honored Guests (1 to
@@ -5550,7 +5550,7 @@
     // the left except 6 and 9 (F on the right). Measures 6–7 waltz onto the diagonal, 1 tape each
     // (the line turns of `xToLineSnapshots("blooms")`); Measure 8 holds there for now.
     function lineSendOutSnapshots() {
-      const title = "Transition to the blooms";
+      const title = "Transition to Diagonal Line Cascade";
       const last = lineCascadeSnapshots().at(-1);
       if (!last) return [];
       const fix = (value) => Number(value.toFixed(3));
@@ -5912,7 +5912,7 @@
       {
         id: "waltz-transition-to-blooms",
         section: WALTZ,
-        name: "12 · Transition to the blooms",
+        name: "12 · Transition to Diagonal Line Cascade",
         snapshots: lineSendOutSnapshots,
       },
       {
