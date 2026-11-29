@@ -5433,13 +5433,34 @@
     }));
     const bombasticSeed = () => xToLineSnapshots("horizontal").seed;
     // Section 16, Strings Descent, starts where Bombastic ends (its last measure, Ariel, 11/28).
-    const stringsDescentSnapshots = () => bombasticSnapshots().slice(-1)
-      .map((shot) => ({
-        ...structuredClone(shot),
-        // Bombastic's send-out yellow stays in Bombastic.
-        items: shot.items.map((item) => ({ ...item, groupColor: "neutral" })),
-        annotation: { title: "Strings Descent", subtitle: "Start" },
-      }));
+    // Measures 1–6 (Ariel, 11/28), all in the Start spots. "Oriented": follows right, leads left (the
+    // lead's half "west"). "Split": L and F apart side by side across the spot, one piece radius
+    // either side, the follow to the left and the lead to the right. Measure 5 wasn't given, so it has
+    // no frame yet.
+    const stringsDescentSnapshots = () => {
+      const title = "Strings Descent";
+      const last = bombasticSnapshots().at(-1);
+      if (!last) return [];
+      // Bombastic's send-out yellow stays in Bombastic.
+      const start = last.items.map((item) => ({ ...structuredClone(item), groupColor: "neutral" }));
+      const as = (subtitle, items) => ({ ...structuredClone(last), count: items.length, annotation: { title, subtitle }, items });
+      const oriented = (subtitle) => as(subtitle, start.map((item) => ({ ...structuredClone(item), facingMode: "west" })));
+      const split = (subtitle) => as(subtitle, start.flatMap((item) => [["follow", -1], ["lead", 1]].map(([role, side]) => ({
+        ...structuredClone(item), key: `${item.number}:${role}`, role, displayMode: "partner", facingMode: "west",
+        x: Number((item.x + side * PIECE_RADIUS).toFixed(3)),
+      }))));
+      return [
+        as("Start", structuredClone(start)),
+        oriented("Measure 1"),
+        oriented("Measure 2"),
+        split("Measure 3 Beat 123"),
+        oriented("Measure 3 Beat 456"),
+        split("Measure 4 Beat 123"),
+        oriented("Measure 4 Beat 456"),
+        split("Measure 6 Beat 123"),
+        split("Measure 6 Beat 456"),
+      ];
+    };
     // Sections 17–18 are seeded with 15's Start, the horizontal line (Ariel, 11/19); their
     // choreography is still to come.
     const seededFromBombastic = (title) => () => bombasticSeed().slice(0, 1)
