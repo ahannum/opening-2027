@@ -5036,10 +5036,11 @@
           return named(line, swirl, subtitle);
         };
         // Bombastic Measures 3–5 (Ariel, 11/28): green and blue in one horizontal line through the
-        // middle of the inside circle, west to east 4 13 7 10 6 11 9 8, neighbours a little apart.
+        // middle of the inside circle, west to east 4 13 7 10 6 11 9 8, fitted inside the circle
+        // (Ariel, 11/28): the end couples sit on the inside circle.
         const INSIDE_LINE = [4, 13, 7, 10, 6, 11, 9, 8];
         const insideLine = (shot) => {
-          const across = PIECE_RADIUS * 2.2;
+          const across = (2 * INNER_RADIUS) / (INSIDE_LINE.length - 1);
           shot.items.forEach((item) => {
             const index = INSIDE_LINE.indexOf(item.number);
             if (index < 0) return;
