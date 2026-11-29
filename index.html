@@ -5464,10 +5464,10 @@
     // choreography is still to come.
     const finaleOneSnapshots = () => stringsDescentSnapshots().slice(-1)
       .map((shot) => ({ ...structuredClone(shot), annotation: { title: "Finale I", subtitle: "Start" } }));
-    // Section 18 is seeded with 15's Start, the horizontal line (Ariel, 11/19); its choreography is
-    // still to come.
-    const seededFromBombastic = (title) => () => bombasticSeed().slice(0, 1)
-      .map((shot) => ({ ...structuredClone(shot), annotation: { title, subtitle: "Start" } }));
+    // Section 18, Epilogue, always starts where Finale I ends (its last frame, whatever that is as
+    // Finale I grows; Ariel, 11/28); its choreography is still to come.
+    const epilogueSnapshots = () => finaleOneSnapshots().slice(-1)
+      .map((shot) => ({ ...structuredClone(shot), annotation: { title: "Epilogue", subtitle: "Start" } }));
     // Waltz section 11B, Cascade (Ariel, 11/16): 3 measures in the vertical line, counted in 6. The
     // cascade runs front to back (from the Honored Guests): one couple a beat through Measures 1–2,
     // each colored in cascade order on its beat and staying colored; the back 4 couples go together
@@ -5927,7 +5927,7 @@
         id: "waltz-epilogue",
         section: WALTZ,
         name: "18 · Epilogue",
-        snapshots: seededFromBombastic("Epilogue"),
+        snapshots: epilogueSnapshots,
       },
     ];
 
