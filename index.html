@@ -1322,6 +1322,8 @@
       // 15's Measures 8–10: the couples doing the send out + hold that measure, one lemon yellow,
       // apart from 13's golden bloom1 and 15's amber (Ariel, 11/28).
       sendOutHold: "#f4e01b",
+      // ...and the couples from an earlier measure still holding their send out: a dark gray (Ariel, 11/28).
+      sendOutHeld: "#6f6f6f",
       // Sixteen colors in order, red through violet, for showing when each couple goes in a cascade.
       ...Object.fromEntries(Array.from({ length: 16 }, (_, index) => [
         `cascade${index + 1}`, `hsl(${Math.round((index * 285) / 15)}, 78%, 66%)`,
@@ -5417,12 +5419,15 @@
     // outlined line), and the swirl's own Orphan 3 frame is dropped.
     // No group colors from Measure 7 on (Ariel, 11/28).
     // Measures 8–10 (Ariel, 11/28): only the couples doing the send out + hold that measure are
-    // highlighted, in one yellow; everyone else is plain. Matches the WIP Waltz table's ● Send out lines.
+    // highlighted, in one yellow; couples from an earlier measure still holding get a dark gray outline;
+    // everyone else is plain. Matches the WIP Waltz table's ● Send out lines.
     const BOMBASTIC_SEND_OUTS = { 8: [4, 13, 7, 10, 6, 11, 9, 8, 12, 16], 9: [15, 3], 10: [14, 2] };
     const bombasticSnapshots = () => xToLineSnapshots("horizontal").swirl.slice(SWIRL_FRAMES).filter((_, index) => index !== 1).map((shot, index) => ({
       ...shot,
       ...(index >= 7 ? { items: shot.items.map((item) => ({
-        ...item, groupColor: (BOMBASTIC_SEND_OUTS[index] || []).includes(item.number) ? "sendOutHold" : "neutral",
+        ...item, groupColor: (BOMBASTIC_SEND_OUTS[index] || []).includes(item.number) ? "sendOutHold"
+          : Object.entries(BOMBASTIC_SEND_OUTS).some(([at, list]) => at < index && list.includes(item.number)) ? "sendOutHeld"
+          : "neutral",
       })) } : {}),
       annotation: { title: "Theme 1: Bombastic", subtitle: index === 0 ? "Orphan 3" : `Measure ${index}` },
     }));
