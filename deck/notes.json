@@ -1963,7 +1963,7 @@
    "dance": "Waltz",
    "number": 11,
    "part": "B",
-   "title": "11B · Vertical Line Cascade: Sweeps",
+   "title": "11B · Vertical Line Cascade: Arm Sweeps",
    "overview": "",
    "columns": [
     "Counts",
@@ -2052,6 +2052,219 @@
      "123 Pause in Frame\n456 Out, Turn outward, F facing HG, L anti-HG",
      "Arms floating\n456 Turn over Right shoulder",
      "456 on Turn over Right shoulder Blade"
+    ]
+   ]
+  },
+  {
+   "dance": "Waltz",
+   "number": 13,
+   "part": "",
+   "title": "13 · Diagonal Line Cascade: Reaches",
+   "overview": "",
+   "columns": [
+    "Counts",
+    "Choreo",
+    "F notes",
+    "L notes"
+   ],
+   "rows": [
+    [
+     "Reach 1 (1.5 measures)",
+     "Sweeping arm cascade\n- L and F are back to back, facing away from the diagonal line, Fs on the HG side\n- Treat it like a 16-count cascade using 8 out of the 9 beats\n- Motion of the cascade is one arm sweeping up from below to horizontal\n\n1& Couple 1 and 13\n2& Couple 14 and 10\n3& Couple 15 and 11\n4& Couple 12 and 8\n5& Couple 4 and 16\n6& Couple 7 and 3\n1& Couple 6 and 2\n2& Couple 9 and 5\n3 Couple 9 and 5, make your arms stretchier to take up this beat and make it continuous with the next cascade",
+     "Left arm for cascade",
+     "Right arm for cascade"
+    ],
+    [
+     "Reach 2 (1.5 measures)",
+     "The arm that ended the last cascade in a reach now swings up and over to the other side, and end with L and F in frame\n- Cascade counts are reversed compared to above order\n\n1& Couple 5 and 9\n2& Couple 2 and 6\n3& Couple 3 and 7\n4& Couple 16 and 4\n5& Couple 8 and 12\n6& Couple 11 and 15\n1& Couple 10 and 14\n2& Couple 13 and 1\n3 Hold",
+     "",
+     ""
+    ],
+    [
+     "Orphan 3\n(count like 4-5-6 of the last part)",
+     "Use an outside turn for the F to travel across the diagonal line and end up on the side away from HG, L facing F\n4-5-6 Frame",
+     "",
+     ""
+    ],
+    [
+     "",
+     "1-2-3 F outside turn\n4-5-6 Finish outside turn and be oriented so Ls face west, Fs face east",
+     "",
+     ""
+    ],
+    [
+     "Measure 1",
+     "Lower diagonal (1, 13, 14, 10, 15, 11, 12, 8): arabesque dip\nL kneel: left knee down, right knee up\nF will have right leg up 90 degrees; get in this position\nUpper diagonal (4, 16, 7, 3, 6, 2, 9, 5): hold",
+     "Right leg up, toe pointed. Right hand on Ls hand, left hand on Ls shoulder",
+     "Left hand palm up supporting F hand, right hand bladed"
+    ],
+    [
+     "Measure 2",
+     "Upper diagonal (4, 16, 7, 3, 6, 2, 9, 5): arabesque dip\nL kneel: left leg down, right knee up\nF will have right leg up 90 degrees; get in this position\nLower diagonal (1, 13, 14, 10, 15, 11, 12, 8): hold",
+     "Right leg up, toe pointed",
+     ""
+    ],
+    [
+     "Measure 3",
+     "1-2-3-4-5-6 Up out of dip; use it to get into orientation\nLower diagonal: L backing LOD\nUpper diagonal: F backing LOD",
+     "",
+     ""
+    ],
+    [
+     "Measure 4",
+     "1-2-3 F outside turn\n4-5-6 If you need to, reorient: couples 1, 13, 15, 11, 4, 16, 6, 2",
+     "",
+     ""
+    ],
+    [
+     "Measure 5",
+     "Start waltzing\n● 1-2-3 Yellow: couples 1, 13, 5, 9\n● 4-5-6 Orange: couples 10, 14, 2, 6",
+     "",
+     ""
+    ],
+    [
+     "Measure 6",
+     "Start waltzing\n● 1-2-3 Magenta: couples 3, 7, 11, 15\n● 4-5-6 Purple: couples 16, 4, 8, 12",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "dance": "Waltz",
+   "number": 14,
+   "part": "",
+   "title": "14 · Horizontal Line Cascade: Spin In",
+   "overview": "",
+   "columns": [
+    "Counts",
+    "Choreo",
+    "F notes",
+    "L notes"
+   ],
+   "rows": [
+    [
+     "Measure 1",
+     "pause (so the audience can appreciate the half black half white)",
+     "",
+     ""
+    ],
+    [
+     "Measure 2",
+     "1: Reorient",
+     "",
+     ""
+    ],
+    [
+     "Measure 3",
+     "1-3: half the ppl reorient, such that now every other couple is facing or backing HG\n\nIn the next part, the send outs should end with L facing 45deg to the left (relative to facing HG/anti-HG) and F facing the L\n4: Send out group 1 (left side from HG perspective, first 5 couples)",
+     "",
+     ""
+    ],
+    [
+     "Measure 4",
+     "1: Send out group 2 (middle 5 couples)\n4: Send out group 3 (last 6 couples)",
+     "",
+     ""
+    ],
+    [
+     "Measure 5",
+     "Cascade: F outside turn in place (so you’re maintaining the tilted orientation)\nStart the turn on your beat (turn will take 3 counts)\n\n1 Couple 1 and 13\n2 Couple 14 and 10\n3 Couple 15 and 11\n4 Couple 12 and 8\n5 Couple 4 and 16\n6 Couple 7 and 3",
+     "",
+     ""
+    ],
+    [
+     "Measure 6\nCount “1-2-3-4-down-up-hit”, the “hit” being the start of the orphan 3 next",
+     "1 Couple 6 and 2\n2 Couple 9 and 5\n\n3 Last cascade finishing turn\n4 Everyone Prep in Frame\n\n5 Everyone Down for Lift\n6 Everyone start going Up in flying legs left",
+     "",
+     ""
+    ],
+    [
+     "Orphan 3",
+     "Flying Legs Lift, peak crest is on 1 \nRotation is ~ 90 degrees so F starts little to L’s left and ends a little to the L’s right",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "dance": "Waltz",
+   "number": 15,
+   "part": "",
+   "title": "15 · Theme 1: Bombastic",
+   "overview": "",
+   "columns": [
+    "Counts",
+    "Choreo",
+    "F notes",
+    "L notes"
+   ],
+   "rows": [
+    [
+     "Orphan 3 \n(From previous section)",
+     "Flying Legs Lift (from 14)",
+     "",
+     ""
+    ],
+    [
+     "Measure 1",
+     "Waltz\n●● Amber + rose: peel off the line ends onto the outside circle (1, 5: 1 tape LOD; 14, 2: onto the end tapes)\n●● Green + blue: go in the direction slightly away from the line (green behind, blue in front)",
+     "●● Amber + rose: backing LOD once on the circle",
+     "●● Amber + rose: forward LOD once on the circle"
+    ],
+    [
+     "Measure 2",
+     "Waltz\n●● Amber + rose: 1 more tape LOD; 15, 3 onto the end tapes\n●● Green + blue: small waltz toward the center",
+     "",
+     ""
+    ],
+    [
+     "Measure 3",
+     "●● Amber + rose:\n1-2-3 F outside turn while L stay planted,  during the turn F travels ¾ tape LOD and moves slightly to the outside\n● Hold: 4-5-6 with F facing against LOD, L facing LOD\n\n●● Green + blue: small waltz with under rotation into 1 line across the middle of the inside circle, west to east 4 13 7 10 6 11 9 8 (the end couples on the inside circle)",
+     "●● Amber + rose: backing LOD\n●● Green + blue: end with green F faces HG, blue F faces anti-HG",
+     "●● Amber + rose: forward LOD"
+    ],
+    [
+     "Measure 4",
+     "●● Amber + rose:\n1-3 L walk under the arch made by your left arm and turn over left shoulder to end up splitting the tape (you together travel the last ¼ tape)\n4-5 frame\n6 “down” for rotating up/down lift\nEnd L backing LOD!\n\n●● Green + blue:\n1-3: F outside turn\n4-5: frame\n6: “down” for the up/down lift",
+     "",
+     ""
+    ],
+    [
+     "Measure 5",
+     "Lifts\n●● Amber + rose: Rotating up/down lift: F goes from facing LOD to backing LOD\n●● Green + blue: Up/Down lift, alternating couples facing HG/anti-HG (see formation)",
+     "",
+     ""
+    ],
+    [
+     "Measure 6",
+     "Waltz\n●● Amber + rose: 1 tape LOD\n●● Green + blue: onto the inside circle (green north half, blue south half), this will feel like an under rotation to end with F backing LOD",
+     "",
+     ""
+    ],
+    [
+     "Measure 7",
+     "Pivot, Pivot\nOutside circle: 1 tape LOD\nInside circle: 2 tapes LOD",
+     "",
+     ""
+    ],
+    [
+     "Measure 8",
+     "Waltz: 15, 14, 1 and 5, 2, 3 go 1 tape LOD\nSend out + hold: green + blue (4, 13, 7, 10, 6, 11, 9, 8) and 12 + 16 (plant): 1-2-3 F is sent out down LOD, end both L and F facing radially outward, arm hit up on 4-5-6, End orientation L Facing LOD",
+     "Hit for the sendout (green + blue: 4, 13, 7, 10, 6, 11, 9, 8; plus 12 + 16): Arm sweeps down from above: up on 4, blooms out to horizontal, ends palm down, stretched out parallel to ground",
+     "For sendout: Lead an outside turn on 1 while you stay planted"
+    ],
+    [
+     "Measure 9",
+     "Waltz: 14, 1, 2, 5\nSend out + hold: 15 + 3 F send out down LOD\nHold: everyone else",
+     "Hit for the sendout (15 + 3): Arm comes from below, palm down, ballet fingers\nstretched out parallel to ground",
+     ""
+    ],
+    [
+     "Measure 10",
+     "Waltz: 1, 5\nSend out + hold: 14 + 2 F send out down LOD\nHold: everyone else",
+     "Hit for the sendout (14 + 2): Arm comes from below, ballet fingers\nstretched out parallel to ground",
+     ""
     ]
    ]
   }
@@ -2230,6 +2443,27 @@
    "dance": "Waltz",
    "number": 12,
    "formation": "| → diagonal line",
+   "notes": [],
+   "links": []
+  },
+  {
+   "dance": "Waltz",
+   "number": 13,
+   "formation": "diagonal → horizontal line",
+   "notes": [],
+   "links": []
+  },
+  {
+   "dance": "Waltz",
+   "number": 14,
+   "formation": "horizontal line",
+   "notes": [],
+   "links": []
+  },
+  {
+   "dance": "Waltz",
+   "number": 15,
+   "formation": "horizontal line",
    "notes": [],
    "links": []
   }
