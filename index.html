@@ -5238,13 +5238,13 @@
               // "Measure 8" (Ariel, 11/23), the next measure: everyone travels along the line of dance on
               // their own circle, 1 tape on the outside, 2 on the inside (green and blue).
               const next = named({ ...structuredClone(shot), items: shot.items.map((item) => ({ ...item, ...turnLod(item, item.groupColor === "green" || item.groupColor === "blue" ? 2 : 1) })) }, swirl, "Measure 8");
-              // Bombastic Measure 8 (Ariel, 11/24): the inside circle (green and blue) turns 2 more
-              // tapes along the line of dance; on the outside circle 12 and 16 plant on their spots
-              // while 15, 14, 1 and 5, 2, 3 travel 1 more tape.
+              // Bombastic Measure 8 (Ariel, 11/24): on the outside circle 12 and 16 plant on their spots
+              // while 15, 14, 1 and 5, 2, 3 travel 1 more tape. The inside circle (green and blue) holds
+              // its Measure 7 spots (Ariel, 11/29; it used to turn 2 more tapes).
               const inside = (item) => item.groupColor === "green" || item.groupColor === "blue";
               const planted = [12, 16];
               const after = named({ ...structuredClone(next), items: next.items.map((item) => ({
-                ...item, ...(inside(item) ? turnLod(item, 2) : planted.includes(item.number) ? {} : turnLod(item, 1)),
+                ...item, ...(inside(item) || planted.includes(item.number) ? {} : turnLod(item, 1)),
               })) }, swirl, "Measure 9");
               // Bombastic Measure 9 (Ariel, 11/28): 14, 1, 2 and 5 travel 1 more tape along the line of
               // dance; everyone else holds. Measure 10: 1 and 5 travel 1 more tape; everyone else holds.
