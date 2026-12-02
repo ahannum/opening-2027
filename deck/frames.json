@@ -2009,7 +2009,7 @@
    "id": "waltz-descending-ride",
    "name": "16 · Descending Ride",
    "section": "Waltz",
-   "fingerprint": "ikr33",
+   "fingerprint": "1q9ti47",
    "frames": [
     {
      "src": "waltz-descending-ride/01.jpg",
@@ -2072,11 +2072,86 @@
    "id": "waltz-finale-1",
    "name": "17 · Finale I",
    "section": "Waltz",
-   "fingerprint": "gk96b7",
+   "fingerprint": "qcokgl",
    "frames": [
     {
      "src": "waltz-finale-1/01.jpg",
      "subtitle": "Start",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/02.jpg",
+     "subtitle": "Exciting Measure 1",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/03.jpg",
+     "subtitle": "Exciting Measure 2 Beat 123",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/04.jpg",
+     "subtitle": "Exciting Measure 2 Beat 456",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/05.jpg",
+     "subtitle": "Exciting Orphan 3",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/06.jpg",
+     "subtitle": "Response Measure 1",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/07.jpg",
+     "subtitle": "Response Measure 2 Beat 123",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/08.jpg",
+     "subtitle": "Response Measure 2 Beat 456",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/09.jpg",
+     "subtitle": "Response Orphan 3",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/10.jpg",
+     "subtitle": "Ominous Measure 1",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/11.jpg",
+     "subtitle": "Ominous Measure 2",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/12.jpg",
+     "subtitle": "Boms Measure 1",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/13.jpg",
+     "subtitle": "Boms Orphan 2",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/14.jpg",
+     "subtitle": "15-Point Cascade Measure 1",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/15.jpg",
+     "subtitle": "15-Point Cascade Measure 2",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/16.jpg",
+     "subtitle": "15-Point Cascade Orphan 3",
      "note": ""
     }
    ]
@@ -2085,7 +2160,7 @@
    "id": "waltz-epilogue",
    "name": "18 · Epilogue",
    "section": "Waltz",
-   "fingerprint": "izyb28",
+   "fingerprint": "gxzyi",
    "frames": [
     {
      "src": "waltz-epilogue/01.jpg",
