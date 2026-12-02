@@ -5497,10 +5497,12 @@
       const OUTSIDE = [1, 2, 3, 5, 12, 14, 15, 16];
       const outside = (item) => OUTSIDE.includes(item.number);
       const fix = (value) => Number(value.toFixed(3));
-      // `tapes` along the line of dance (counterclockwise on the board, 22.5° a tape), keeping the ring.
-      const alongLod = (item, tapes) => {
+      // `tapes` along the line of dance (counterclockwise on the board, 22.5° a tape), keeping the
+      // ring unless `inward` (0–1) moves it that share of the way in to the inside circle.
+      const alongLod = (item, tapes, inward = 0) => {
         const angle = Math.atan2(item.y - CENTER.y, item.x - CENTER.x) - (tapes * Math.PI) / 8;
-        const radius = Math.hypot(item.x - CENTER.x, item.y - CENTER.y);
+        const from = Math.hypot(item.x - CENTER.x, item.y - CENTER.y);
+        const radius = from + (INNER_RADIUS - from) * inward;
         return { ...item, x: fix(CENTER.x + radius * Math.cos(angle)), y: fix(CENTER.y + radius * Math.sin(angle)) };
       };
       const frames = [];
@@ -5518,11 +5520,14 @@
       step("Exciting Measure 2 Beat 123", face("cw"));
       step("Exciting Measure 2 Beat 456", undefined, (item) => !outside(item));
       step("Exciting Orphan 3", undefined, outside);
-      // Waltz F backing LOD 1 tape: the inside circle makes it, the outside circle almost (¾ tape)...
-      step("Response Measure 1", (item) => alongLod(item, outside(item) ? 0.75 : 1));
-      // ...and finishes onto its tape (step-step-step), ending F backing radially out; the inside
-      // circle orients L backing radially out.
-      step("Response Measure 2 Beat 123", (item) => outside(item) ? { ...alongLod(item, 0.25), facingMode: "in" } : { ...item, facingMode: "out" });
+      // Waltz F backing LOD 1 tape: the inside circle makes it; the outside circle waltzes in onto
+      // the inside circle, 1 tape along (1 ends between 9 and 6; Ariel, 12/1), and almost makes it
+      // (¾ of the way)...
+      step("Response Measure 1", (item) => outside(item) ? alongLod(item, 0.75, 0.75) : alongLod(item, 1));
+      // ...and finishes onto its inside-circle spot (step-step-step), ending F backing radially out;
+      // the couples who were on the inside circle orient L backing radially out. Everyone is on
+      // the inside circle from here, the two rings alternating.
+      step("Response Measure 2 Beat 123", (item) => outside(item) ? { ...alongLod(item, 0.25, 1), facingMode: "in" } : { ...item, facingMode: "out" });
       step("Response Measure 2 Beat 456", undefined, (item) => !outside(item));
       step("Response Orphan 3", undefined, outside);
       // Everyone reorients: the inside circle F backing radially out, the outside circle L backing radially out.
