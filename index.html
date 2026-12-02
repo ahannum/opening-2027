@@ -5454,12 +5454,12 @@
       annotation: { title: "Theme 1: Bombastic", subtitle: index === 0 ? "Orphan 3" : `Measure ${index}` },
     }));
     const bombasticSeed = () => xToLineSnapshots("horizontal").seed;
-    // Section 16, Strings Descent, starts where Bombastic ends (its last measure, Ariel, 11/28).
+    // Section 16, Descending Ride, starts where Bombastic ends (its last measure, Ariel, 11/28).
     // Measures 1–6 (Ariel, 11/28), all in the Start spots, couples joined throughout; only the
     // orientation switches. "Right": follows right, leads left (the lead's half "west"). "Left":
     // follows left, leads right (the lead's half "east"). Measure 5 is the same as Measure 4.
-    const stringsDescentSnapshots = () => {
-      const title = "Strings Descent";
+    const descendingRideSnapshots = () => {
+      const title = "Descending Ride";
       const last = bombasticSnapshots().at(-1);
       if (!last) return [];
       // Bombastic's send-out yellow stays in Bombastic.
@@ -5482,10 +5482,60 @@
         followsLeft("Measure 6 Beat 456"),
       ];
     };
-    // Section 17, Finale I, starts where Strings Descent ends (its last frame, Ariel, 11/28); its
-    // choreography is still to come.
-    const finaleOneSnapshots = () => stringsDescentSnapshots().slice(-1)
-      .map((shot) => ({ ...structuredClone(shot), annotation: { title: "Finale I", subtitle: "Start" } }));
+    // Section 17, Finale I, starts where Descending Ride ends (its last frame, Ariel, 11/28). Measures
+    // from the music (Ariel, 12/1): the "exciting 2.5m" call (Exciting Measures 1–2 + Orphan 3) and
+    // response (Response Measures 1–2 + Orphan 3), Ominous Measures 1–2 (hits on the 1s), 3 "boms"
+    // (Boms Measure 1 + Orphan 2), then the 15-point cascade (Measures 1–2 + Orphan 3). Choreo from
+    // Ariel's WIP Waltz table (12/1). The outside circle is 1, 2, 3, 5, 12, 14, 15, 16 and the inside
+    // circle 4, 6, 7, 8, 9, 10, 11, 13. An outside turn keeps the couple on the spot of the frame
+    // before; the couples turning are shown in amber. Facings ("lead's half"): F backing LOD "cw",
+    // F backing radially out "in", L backing radially out "out".
+    const finaleOneSnapshots = () => {
+      const title = "Finale I";
+      const last = descendingRideSnapshots().at(-1);
+      if (!last) return [];
+      const OUTSIDE = [1, 2, 3, 5, 12, 14, 15, 16];
+      const outside = (item) => OUTSIDE.includes(item.number);
+      const fix = (value) => Number(value.toFixed(3));
+      // `tapes` along the line of dance (counterclockwise on the board, 22.5° a tape), keeping the ring.
+      const alongLod = (item, tapes) => {
+        const angle = Math.atan2(item.y - CENTER.y, item.x - CENTER.x) - (tapes * Math.PI) / 8;
+        const radius = Math.hypot(item.x - CENTER.x, item.y - CENTER.y);
+        return { ...item, x: fix(CENTER.x + radius * Math.cos(angle)), y: fix(CENTER.y + radius * Math.sin(angle)) };
+      };
+      const frames = [];
+      let items = last.items.map((item) => ({ ...structuredClone(item), groupColor: "neutral" }));
+      // Each step changes the previous frame's spots and facings; `turning` picks the amber couples.
+      const step = (subtitle, change = (item) => item, turning = () => false) => {
+        items = items.map((item) => change({ ...item, groupColor: "neutral" }));
+        frames.push({ ...structuredClone(last), count: items.length, annotation: { title, subtitle },
+          items: items.map((item) => ({ ...structuredClone(item), groupColor: turning(item) ? "amber" : "neutral" })) });
+      };
+      const face = (mode) => (item) => ({ ...item, facingMode: typeof mode === "function" ? mode(item) : mode });
+      step("Start");
+      // Pause in the up position.
+      step("Exciting Measure 1");
+      step("Exciting Measure 2 Beat 123", face("cw"));
+      step("Exciting Measure 2 Beat 456", undefined, (item) => !outside(item));
+      step("Exciting Orphan 3", undefined, outside);
+      // Waltz F backing LOD 1 tape: the inside circle makes it, the outside circle almost (¾ tape)...
+      step("Response Measure 1", (item) => alongLod(item, outside(item) ? 0.75 : 1));
+      // ...and finishes onto its tape (step-step-step), ending F backing radially out; the inside
+      // circle orients L backing radially out.
+      step("Response Measure 2 Beat 123", (item) => outside(item) ? { ...alongLod(item, 0.25), facingMode: "in" } : { ...item, facingMode: "out" });
+      step("Response Measure 2 Beat 456", undefined, (item) => !outside(item));
+      step("Response Orphan 3", undefined, outside);
+      // Everyone reorients: the inside circle F backing radially out, the outside circle L backing radially out.
+      step("Ominous Measure 1", face((item) => outside(item) ? "out" : "in"));
+      step("Ominous Measure 2", face("in"));
+      step("Boms Measure 1", face("out"));
+      // Prep the phoenix lift.
+      step("Boms Orphan 2");
+      step("15-Point Cascade Measure 1");
+      step("15-Point Cascade Measure 2");
+      step("15-Point Cascade Orphan 3");
+      return frames;
+    };
     // Section 18, Epilogue, always starts where Finale I ends (its last frame, whatever that is as
     // Finale I grows; Ariel, 11/28); its choreography is still to come.
     const epilogueSnapshots = () => finaleOneSnapshots().slice(-1)
@@ -5934,10 +5984,10 @@
         snapshots: bombasticSnapshots,
       },
       {
-        id: "waltz-strings-descent",
+        id: "waltz-descending-ride",
         section: WALTZ,
-        name: "16 · Strings Descent",
-        snapshots: stringsDescentSnapshots,
+        name: "16 · Descending Ride",
+        snapshots: descendingRideSnapshots,
       },
       {
         id: "waltz-finale-1",
