@@ -5531,9 +5531,29 @@
       step("Boms Measure 1", face("out"));
       // Prep the phoenix lift.
       step("Boms Orphan 2");
-      step("15-Point Cascade Measure 1");
-      step("15-Point Cascade Measure 2");
-      step("15-Point Cascade Orphan 3");
+      // The 15-point cascade (Ariel, 12/1): one couple a beat over the 15 beats (Measures 1–2 +
+      // Orphan 3), from the couple closest to the Honored Guests and on along the line of dance
+      // round the circle, both rings in angle order. 16 couples on 15 beats, so the last two go
+      // together on beat 15. Each couple is colored in cascade order on its beat and stays colored.
+      const guests = { x: CENTER.x, y: CENTER.y + 1000 };
+      const lodAngle = (item, from) => {
+        const turn = from - Math.atan2(item.y - CENTER.y, item.x - CENTER.x);
+        return ((turn % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI);
+      };
+      const first = [...items].sort((a, b) => Math.hypot(a.x - guests.x, a.y - guests.y) - Math.hypot(b.x - guests.x, b.y - guests.y))[0];
+      const firstAngle = Math.atan2(first.y - CENTER.y, first.x - CENTER.x) + 1e-6;
+      const cascade = [...items].sort((a, b) => lodAngle(a, firstAngle) - lodAngle(b, firstAngle)).map((item) => item.number);
+      const beatOf = (number) => Math.min(cascade.indexOf(number) + 1, 15);
+      const cascadeStep = (subtitle, throughBeat) => {
+        step(subtitle);
+        frames.at(-1).items.forEach((item) => {
+          const beat = beatOf(item.number);
+          if (beat <= throughBeat) item.groupColor = `cascade${cascade.indexOf(item.number) + 1}`;
+        });
+      };
+      cascadeStep("15-Point Cascade Measure 1", 6);
+      cascadeStep("15-Point Cascade Measure 2", 12);
+      cascadeStep("15-Point Cascade Orphan 3", 15);
       return frames;
     };
     // Section 18, Epilogue, always starts where Finale I ends (its last frame, whatever that is as
