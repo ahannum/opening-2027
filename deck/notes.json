@@ -815,27 +815,6 @@
      "",
      "",
      ""
-    ],
-    [
-     "Measure 16",
-     "L/F Shampoo",
-     "",
-     "",
-     ""
-    ],
-    [
-     "Orphan 2",
-     "F fast turn",
-     "",
-     "",
-     ""
-    ],
-    [
-     "Next 3 measures",
-     "Gallop to V",
-     "",
-     "",
-     ""
     ]
    ]
   },
@@ -853,8 +832,20 @@
    ],
    "rows": [
     [
+     "Measure 16",
+     "L/F Shampoo",
+     "",
+     ""
+    ],
+    [
+     "Measure 17",
+     "L/F Shampoo back to frame",
+     "",
+     ""
+    ],
+    [
      "Orphan 2",
-     "Pause in frame, be ready for sendout",
+     "Frame R-R and F backing HG L Facing HG\nPause in frame, be ready for sendout",
      "",
      ""
     ],
