@@ -811,7 +811,14 @@
     ],
     [
      "Measure 15",
-     "1-2: Gallop to V\n3-4: Stop oriented L facing East, F facing W, Frame Right to Right",
+     "Gallop to V",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Orphan 2",
+     "1-2: Stop oriented L facing East, F facing W, take right to right hands",
      "",
      "",
      ""
@@ -832,68 +839,74 @@
    ],
    "rows": [
     [
-     "Measure 16",
-     "L/F Shampoo",
+     "Measure 1",
+     "L/F Shampoo out",
      "",
      ""
     ],
     [
-     "Measure 17",
-     "L/F Shampoo back to frame",
+     "Measure 2",
+     "L/F Shampoo back in to frame",
      "",
      ""
     ],
     [
      "Orphan 2",
-     "Frame R-R and F backing HG L Facing HG\nPause in frame, be ready for sendout",
+     "1-2 Frame R-R and reorient so F backing HG L Facing HG",
      "",
      ""
     ],
     [
      "Measure 1",
-     "8-point sendout cascade (on the half notes), back to front",
+     "8-point toss-across cascade (on the half notes), starting at the back and propagating forward.\nWest side: toss across to Ls right side\nEast side: toss across to Ls left side",
+     "West side: right arm up\nEast side: left arm up",
+     "West side: lunge to left, right arm akimbo\nEast side: lunge to right, left arm akimbo"
+    ],
+    [
+     "Measure 2",
+     "Pinwheel prep: F outside arm goes on top (different for east and west sides)\n“hand-twist-wrap-prep”",
      "",
      ""
     ],
     [
-     "Measure 2 + Orphan 2",
-     "Pinwheel prep: F outside arm goes on top (different for left and right sides)",
+     "Orphan 2",
+     "Finishing feeling ready for pinwheel cascade\n& of beat 2: “down” for the the first pinwheelers",
      "",
      ""
     ],
     [
      "Measure 3",
-     "8-point pinwheel cascade (on the half notes), front to back. The “down” for pinwheel will be the half note before your cascade count. Example: front couples “down” on the “and” of the last beat of measure 2.",
-     "",
-     ""
-    ],
-    [
-     "Music tempo changes to significantly slower right here! Be prepared",
-     "",
-     "",
-     ""
+     "First 4 of 8-point pinwheel cascade (on the beats), front to back. The “down” for pinwheel will be the & before your cascade count. Example: front couples “down” on the “and” of the last beat of measure 2, “up” on 1 of this measure",
+     "After pinwheel go to arms floating, you are either a little to the right or to the left of the lead",
+     "Akimbo after pinwheel"
     ],
     [
      "Measure 4",
-     "Get out of pinwheel end and prep for triangle lift (quick turnaround!). “Down” on 4.",
+     "Last 4 of 8-point pinwheel cascade",
      "",
      ""
     ],
     [
-     "Measure 5-6",
-     "Triangle lift: up on 1, do 2 full 360deg rotations in 2 measures",
+     "Measure 5",
+     "Either finishing pinwheel or standing in post-pinwheel stance (see above)",
      "",
      ""
     ],
     [
-     "Measure 7",
-     "Pause in triangle lift for 1-2, put down and prep for dip 3-4",
+     "Measure 6",
+     "Prep for triangle lift\n“Down” on 4. \nWest side: L wrap left arm around Fs hips,",
      "",
-     ""
+     "Wrap right arm around Fs hips, left arm akimbo"
     ],
     [
-     "Measure 8",
-     "Shallow part of dip hit on 1, deep dip on 2 (the last note of the music is on the 2)",
+     "Measure 7-8",
+     "Triangle lift: \n12: Up and pause, all facing HG\n1234: Rotate over Ls left shoulder \n12: Pause, all facing HG",
+     "",
+     "Rotate over left shoulder"
+    ],
+    [
+     "Measure 9",
+     "Finale dip! Dip is different depending on the side, always F head ends up on the outside\n12: Put down \n3: Deep dip hit\n4: F arm up",
      "",
      ""
     ]
@@ -1063,16 +1076,16 @@
      "Hold"
     ],
     [
-     "Measure 3",
+     "Measure 3-4",
+     "Final position: F on inside circle tape, L just to the outside of the inside circle, between tapes, facing anti-LOD (NOT radially out)",
      "",
-     "",
-     "1 music has a big “bom”, shift weight so ready to step on right foot\n4 chaine turn/pivot step (right foot first) towards a spot to the right of the follow (your right)"
+     "1 music has a big “bom”, shift weight so ready to step on right foot\n\nOn the next 456123, do two pivot steps and complete 360deg rotation. (Note that this is half the speed of normal pivot steps, where you would take only three beats to turn 360deg)\n4: pivot step (right foot) towards a spot to the right of the follow (your right)\n1: pivot step (left foot)\n\nOn the last 456 do two pivot steps at the normal speed  \n4-6: two pivot steps (right then left), on the 4-5-&-6"
     ],
     [
      "Measure 4",
      "",
      "",
-     "1 chaine turn/pivot step, but on the “and” step (beat 2.5), when you’re facing towards outside circle, back where you came from, stop here.\n4 hold"
+     "1: pivot step (left foot)\nwhen you’re facing towards outside circle, back where you came from, stop here.\n4"
     ],
     [
      "Measure 5",
