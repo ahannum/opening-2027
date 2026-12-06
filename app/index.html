@@ -734,6 +734,7 @@
         <button type="button" class="speed" id="choreoBtn" aria-pressed="false" aria-controls="notes">Choreo notes</button>
         <button type="button" class="speed" id="speedBtn">Play speed: 1.5 s per frame</button>
         <button type="button" class="speed" id="arrowsBtn" aria-pressed="true">Arrows: on</button>
+        <button type="button" class="speed" id="lettersBtn" aria-pressed="true">L/F letters: on</button>
         <button type="button" class="speed" id="copyBtn">Copy this measure</button>
       </div>
     </div>
@@ -1684,6 +1685,7 @@
       orientBoard(board);
       // A frame can opt out of arrows (planner annotation `noArrows`).
       if (showArrows && !frame.noArrows) drawArrows(nextFrameSvg());
+      if (!showLetters) hideRoleLetters(board);
       board.setAttribute("aria-label", `${frame.title} — ${frame.subtitle || `frame ${frameIndex + 1}`}`);
       setCaption(frame.subtitle || `Frame ${frameIndex + 1}`, frame.note || "");
       scrubber.max = String(frames.length);
@@ -1842,6 +1844,42 @@
       showArrows = !showArrows;
       store.set("showArrows", showArrows ? "on" : "off");
       renderArrowsBtn();
+      if (current?.frames) showFrame();
+    });
+
+    // ---------- L/F letters: the small role marks on dots, which can crowd the partner numbers ----------
+    let showLetters = store.get("showLetters", "on") !== "off";
+
+    // Drops the marks and lets the numbers take their room: a couple's number goes back to full size,
+    // and each half of a same role pair centers its number in the half.
+    function hideRoleLetters(root) {
+      root.querySelectorAll(".piece").forEach((piece) => {
+        const halves = [...piece.querySelectorAll("text.pair-half")];
+        const marks = [...piece.querySelectorAll("text.role-mark")];
+        halves.forEach((number, index) => {
+          const mark = marks[index];
+          if (!mark) return;
+          // The planner sets a half's number 5 before its center and the mark 11 past it, along the split.
+          const nx = Number(number.getAttribute("x")), ny = Number(number.getAttribute("y"));
+          const mx = Number(mark.getAttribute("x")), my = Number(mark.getAttribute("y"));
+          number.setAttribute("x", (nx + (mx - nx) * 5 / 16).toFixed(1));
+          number.setAttribute("y", (ny + (my - ny) * 5 / 16).toFixed(1));
+        });
+        marks.forEach((mark) => mark.remove());
+        piece.classList.remove("has-role-marks");
+      });
+    }
+
+    function renderLettersBtn() {
+      const button = $("#lettersBtn");
+      button.textContent = `L/F letters: ${showLetters ? "on" : "off"}`;
+      button.setAttribute("aria-pressed", String(showLetters));
+    }
+    renderLettersBtn();
+    $("#lettersBtn").addEventListener("click", () => {
+      showLetters = !showLetters;
+      store.set("showLetters", showLetters ? "on" : "off");
+      renderLettersBtn();
       if (current?.frames) showFrame();
     });
 
