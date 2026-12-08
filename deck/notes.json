@@ -6,6 +6,75 @@
  "sections": [
   {
    "dance": "Polka",
+   "number": 1,
+   "part": "",
+   "title": "1 · Intro Theme 1: circle → inside circle",
+   "overview": "Two roles: “Bold one” and “Oblivious one”\nStart in same-role pairs. Bold one has noticed a cute person over there on the next tape (the real partner, the Oblivious one of that pair) and points them out to their friend (an Oblivious one). This means that simultaneously on the next tape over, a different Bold one is pointing out this Oblivious one.\nBold ones approach but get too shy and runs back\nEach Oblivious one just misses seeing their Bold one\nGallop to inside circle with same role partner\nThen the Bold ones boldly make an offer, Oblivious ones accept, and the journey starts with your partner",
+   "columns": [
+    "Counts",
+    "Choreo",
+    "Bold one notes",
+    "Oblivious one notes"
+   ],
+   "rows": [
+    [
+     "Initial set up",
+     "The vibe is you’re huddled up somehow next to a same-role buddy, you can take some artistic liberties here and choose what to do, see the demo video for inspo",
+     "",
+     ""
+    ],
+    [
+     "Measure 1",
+     "",
+     "1-2 point and look at your partner on the next tape\n3-4 look back at your same-role buddy for encouragement",
+     "1-2 look where your buddy’s pointing\n4- nod at your buddy in encouragement"
+    ],
+    [
+     "Measure 2",
+     "",
+     "1234: Get pushed and then walk towards your partner",
+     "1-2 push the bold one over towards their partner"
+    ],
+    [
+     "Measure 3",
+     "",
+     "1 (Big hit in the music) aaaah scary I can’t! Gesture of fear/shy/nerves and turn around and return to friend. Arms akimbo.",
+     "3-4 Look back behind you like “huh i heard something”"
+    ],
+    [
+     "Measure 4",
+     "1: facing same-role partner, both akimbo\n3: take frame",
+     "L role",
+     "F role"
+    ],
+    [
+     "Measure 5",
+     "Gallop into inside circle",
+     "Land on tape",
+     ""
+    ],
+    [
+     "Measure 6",
+     "1: Stop\n3: Open to face forward. Fs go to floating, Ls go to akimbo.",
+     "",
+     ""
+    ],
+    [
+     "Measure 7",
+     "1-2: Bold offers to true partner (to your right)\n3-4: Oblivious accepts",
+     "",
+     ""
+    ],
+    [
+     "Measure 8",
+     "Oblivious Ls will have to be tossed over.\nEnd with everyone with hands pointing radially out",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "dance": "Polka",
    "number": 2,
    "part": "",
    "title": "2 · Theme 1 variation: 2 lines",
@@ -907,6 +976,99 @@
     [
      "Measure 9",
      "Finale dip! Dip is different depending on the side, always F head ends up on the outside\n12: Put down \n3: Deep dip hit\n4: F arm up",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "dance": "Waltz",
+   "number": 1,
+   "part": "",
+   "title": "1 · Introduction",
+   "overview": "",
+   "columns": [
+    "Counts",
+    "Choreo",
+    "F notes",
+    "L notes"
+   ],
+   "rows": [
+    [
+     "Measures 1-2",
+     "Starting positions",
+     "Peaceful smile, eyes closed",
+     "Peaceful smile, eyes closed"
+    ],
+    [
+     "Measures 3-4",
+     "L Wake up",
+     "Starting position,",
+     "123456: Stand up\n223456: Hands bladed, look serene"
+    ],
+    [
+     "Measures 5-6",
+     "L look around",
+     "",
+     "Look over and see your buddies, smile at them\n1: even numbers look right, odd numbers look left\n1: look the other way"
+    ],
+    [
+     "Measure 7-8",
+     "L  +  F stretch",
+     "Eyes open but sleepy\nPalms out\n123456: stretch, start above head and reach horizontal at 6\n123: sweep arms from horizontal, down and around to starting position\n456: hit start position again.\nYou wanna go back to sleeeep",
+     "Smile\nPalms out\n123456: stretch, start above head and reach horizontal at 6\n123: go to bladed\n456: hold"
+    ],
+    [
+     "Measure 9",
+     "Music is completely quiet on 123! But still count it! Critical to know when the shoulder tap is",
+     "Starting position",
+     "123 Pause\n4 Step toward the left of the F (left foot)"
+    ],
+    [
+     "Measure 10",
+     "",
+     "Starting position",
+     "You can use creative license here during the steps: mood is you are happy, anticipating, a little mischievous. Break the 4th wall and look out at audience? They are wondering whats about to happen!\n1 Step (right foot)\n4 Step (left foot)"
+    ],
+    [
+     "Measure 11",
+     "",
+     "Starting position",
+     "1 Step (right foot)\n4 Step (left foot)"
+    ],
+    [
+     "Measure 12",
+     "",
+     "Starting Position",
+     "1 Step (right foot)\n4 collect"
+    ],
+    [
+     "Measure 13",
+     "",
+     "Startled awake, arms floating looking left at the L",
+     "1: Tap F shoulder with right hand\n4: arm gesture up to your left, looking up that way too, smiling. Let’s go have an adventure!!"
+    ],
+    [
+     "Measure 14",
+     "",
+     "123 Gesture to want to sleep, have head to the right leaning away from L\n456: take cross arms hand hold with L",
+     "123: hold arms, look at F\n4: take cross hands with F"
+    ],
+    [
+     "Measure 15",
+     "123: tug towards L\n456: tug towards F",
+     "",
+     ""
+    ],
+    [
+     "Measure 16",
+     "123: tug towards L\n456: tug towards F",
+     "",
+     ""
+    ],
+    [
+     "Measure 17",
+     "Flying legs lift",
      "",
      ""
     ]
@@ -2294,6 +2456,57 @@
      "Measure 10",
      "Waltz: 1, 5\nSend out + hold: 14 + 2 F send out down LOD\nHold: everyone else",
      "Hit for the sendout (14 + 2): Arm comes from below, ballet fingers\nstretched out parallel to ground",
+     ""
+    ]
+   ]
+  },
+  {
+   "dance": "Waltz",
+   "number": 16,
+   "part": "",
+   "title": "16 · Descending Ride",
+   "overview": "",
+   "columns": [
+    "Counts",
+    "Choreo",
+    "F notes",
+    "L notes"
+   ],
+   "rows": [
+    [
+     "Measure 1",
+     "Everyone except 1 and 5:\n1-3: return to frame (were in a send out, F sent along LOD).\n4-6: reorient to get to ride positions (reorient is different for different ppl, just go whatever direction is a shorter distance)\n\n1 and 5:\n1-3: stop\n4-6: reorient\n\nAll end in ride position: Fs are on the right side from HG perspective",
+     "",
+     ""
+    ],
+    [
+     "Measure 2",
+     "1-3: get to ride frame. Orientation is Fs torso mostly facing HG, Ls facing ant-HG\n4-6: hold",
+     "",
+     ""
+    ],
+    [
+     "Measure 3",
+     "Ride (up position).\n360deg in 6 counts",
+     "",
+     ""
+    ],
+    [
+     "Measure 4",
+     "1: F drop to low position\n360deg in 6 counts",
+     "",
+     ""
+    ],
+    [
+     "Measure 5",
+     "Ride (low position)\n360deg in 6 counts",
+     "",
+     ""
+    ],
+    [
+     "Measure 6",
+     "1-3: Ride (low position), 180deg\n4: F pop up",
+     "",
      ""
     ]
    ]
