@@ -5482,14 +5482,13 @@
         followsLeft("Measure 6 Beat 456"),
       ];
     };
-    // Section 17, Finale I, starts where Descending Ride ends (its last frame, Ariel, 11/28). Measures
-    // from the music (Ariel, 12/1): the "exciting 2.5m" call (Exciting Measures 1–2 + Orphan 3) and
+    // Section 17, Finale I, starts where Descending Ride ends (its last frame, Ariel, 11/28). V2
+    // (12/14) follows Sophia's "17 · Finale I V2 Sophia" table on WIP Waltz: Measures 1–4 of
+    // cross-hand waltz anti-LOD, then the "exciting 2.5m" call (Exciting Measures 1–2 + Orphan 3) and
     // response (Response Measures 1–2 + Orphan 3), Ominous Measures 1–2 (hits on the 1s), 3 "boms"
-    // (Boms Measure 1 + Orphan 2), then the 15-point cascade (Measures 1–2 + Orphan 3). Choreo from
-    // Ariel's WIP Waltz table (12/1). The outside circle is 1, 2, 3, 5, 12, 14, 15, 16 and the inside
-    // circle 4, 6, 7, 8, 9, 10, 11, 13. An outside turn keeps the couple on the spot of the frame
-    // before; the couples turning are shown in amber. Facings ("lead's half"): F backing LOD "cw",
-    // F backing radially out "in", L backing radially out "out".
+    // (Boms Measure 1 + Orphan 2), then the 15-point cascade (Measures 1–2 + Orphan 3). The outside
+    // circle is 1, 2, 3, 5, 12, 14, 15, 16 and the inside circle 4, 6, 7, 8, 9, 10, 11, 13.
+    // Facings ("lead's half"): F backing LOD "cw", F backing radially out "in", L backing radially out "out".
     const finaleOneSnapshots = () => {
       const title = "Finale I";
       const last = descendingRideSnapshots().at(-1);
@@ -5514,26 +5513,59 @@
           items: items.map((item) => ({ ...structuredClone(item), groupColor: turning(item) ? "amber" : "neutral" })) });
       };
       const face = (mode) => (item) => ({ ...item, facingMode: typeof mode === "function" ? mode(item) : mode });
+      const angleOf = (item) => Math.atan2(item.y - CENTER.y, item.x - CENTER.x);
+      const at = (angle, radius) => ({ x: fix(CENTER.x + radius * Math.cos(angle)), y: fix(CENTER.y + radius * Math.sin(angle)) });
+      // V2 (Sophia's "17 · Finale I V2 Sophia" table, positions from Ariel, 12/14).
       step("Start");
-      // Pause in the up position.
+      // Pause in the up position, then reorient and frame in (cross hands) to waltz forward anti-LOD.
+      step("Measure 1 Beat 123");
+      step("Measure 1 Beat 456", face("cw"));
+      // Cross-hand waltz anti-LOD: the outside circle 1 tape a measure, the inside circle 2.
+      step("Measure 2", (item) => alongLod(item, outside(item) ? -1 : -2));
+      step("Measure 3", (item) => alongLod(item, outside(item) ? -1 : -2));
+      // Stop and separate.
+      step("Measure 4");
+      // Each outside couple now has an inside couple 1 tape anti-LOD of it (14 and 6, 15 and 7, …).
+      // Exciting (Ariel, 12/14, WIP Waltz slide 7): everyone runs to the same role partner of that
+      // other couple, on the ¾ circle. The leads meet on the outside couple's spoke, the follows on
+      // the inside couple's spoke, the outside couple's dancer radially farther out in each pair.
+      // The two in a pair face each other.
+      const homeAngle = new Map(items.map((item) => [item.number, angleOf(item)]));
+      const tape = Math.PI / 8;
+      const partnerOf = new Map();
+      items.filter(outside).forEach((outer) => {
+        const inner = items.filter((item) => !outside(item))
+          .sort((a, b) => Math.abs(Math.sin((angleOf(a) - angleOf(outer) - tape) / 2)) - Math.abs(Math.sin((angleOf(b) - angleOf(outer) - tape) / 2)))[0];
+        partnerOf.set(outer.number, inner.number).set(inner.number, outer.number);
+      });
+      const pairsSpots = items.flatMap((couple) => ["lead", "follow"].map((role) => {
+        const outer = outside(couple);
+        const spokeOwner = role === "lead" ? (outer ? couple.number : partnerOf.get(couple.number)) : (outer ? partnerOf.get(couple.number) : couple.number);
+        const radius = MIDDLE_RADIUS + (outer ? 1 : -1) * PIECE_RADIUS;
+        return {
+          key: `${couple.number}:${role}`, number: couple.number, role, ring: null, step: null,
+          displayMode: "leadFollow", groupColor: "neutral", facingMode: outer ? "in" : "out",
+          ...at(homeAngle.get(spokeOwner), radius),
+        };
+      }));
+      const asCouples = (radius, facingMode) => [...homeAngle].map(([number, angle]) => ({
+        key: `${number}`, number, role: "couple", ring: null, step: null,
+        displayMode: "leadFollow", groupColor: "neutral", facingMode, ...at(angle, radius),
+      }));
+      items = pairsSpots;
       step("Exciting Measure 1");
-      step("Exciting Measure 2 Beat 123", face("cw"));
-      step("Exciting Measure 2 Beat 456", undefined, (item) => !outside(item));
-      step("Exciting Orphan 3", undefined, outside);
-      // Waltz F backing LOD 1 tape: the inside circle makes it; the outside circle waltzes in onto
-      // the inside circle, 1 tape along (1 ends between 9 and 6; Ariel, 12/1), and almost makes it
-      // (¾ of the way)...
-      step("Response Measure 1", (item) => outside(item) ? alongLod(item, 0.75, 0.75) : alongLod(item, 1));
-      // ...and finishes onto its inside-circle spot (step-step-step), ending F backing radially out;
-      // the couples who were on the inside circle orient L backing radially out. Everyone is on
-      // the inside circle from here, the two rings alternating.
-      step("Response Measure 2 Beat 123", (item) => outside(item) ? { ...alongLod(item, 0.25, 1), facingMode: "in" } : { ...item, facingMode: "out" });
-      step("Response Measure 2 Beat 456", undefined, (item) => !outside(item));
-      step("Response Orphan 3", undefined, outside);
-      // Everyone reorients: the inside circle F backing radially out, the outside circle L backing radially out.
-      step("Ominous Measure 1", face((item) => outside(item) ? "out" : "in"));
-      step("Ominous Measure 2", face("in"));
-      step("Boms Measure 1", face("out"));
+      step("Exciting Measure 2");
+      step("Exciting Orphan 3");
+      // Response: back to the original partner and tape, everyone on the outside circle, F backing
+      // radially out.
+      items = asCouples(OUTER_RADIUS, "in");
+      step("Response Measure 1");
+      step("Response Measure 2");
+      step("Response Orphan 3");
+      step("Ominous Measure 1");
+      // Everyone into the inside circle, L backing radially out.
+      step("Ominous Measure 2", (item) => ({ ...item, ...at(angleOf(item), INNER_RADIUS), facingMode: "out" }));
+      step("Boms Measure 1");
       // Prep the phoenix lift.
       step("Boms Orphan 2");
       // The 15-point cascade (Ariel, 12/1): one couple a beat over the 15 beats (Measures 1–2 +
