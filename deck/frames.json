@@ -2072,7 +2072,7 @@
    "id": "waltz-finale-1",
    "name": "17 · Finale I",
    "section": "Waltz",
-   "fingerprint": "5lp8jm",
+   "fingerprint": "1txn9yh",
    "frames": [
     {
      "src": "waltz-finale-1/01.jpg",
@@ -2081,76 +2081,91 @@
     },
     {
      "src": "waltz-finale-1/02.jpg",
-     "subtitle": "Exciting Measure 1",
+     "subtitle": "Measure 1 Beat 123",
      "note": ""
     },
     {
      "src": "waltz-finale-1/03.jpg",
-     "subtitle": "Exciting Measure 2 Beat 123",
+     "subtitle": "Measure 1 Beat 456",
      "note": ""
     },
     {
      "src": "waltz-finale-1/04.jpg",
-     "subtitle": "Exciting Measure 2 Beat 456",
+     "subtitle": "Measure 2",
      "note": ""
     },
     {
      "src": "waltz-finale-1/05.jpg",
-     "subtitle": "Exciting Orphan 3",
+     "subtitle": "Measure 3",
      "note": ""
     },
     {
      "src": "waltz-finale-1/06.jpg",
-     "subtitle": "Response Measure 1",
+     "subtitle": "Measure 4",
      "note": ""
     },
     {
      "src": "waltz-finale-1/07.jpg",
-     "subtitle": "Response Measure 2 Beat 123",
+     "subtitle": "Exciting Measure 1",
      "note": ""
     },
     {
      "src": "waltz-finale-1/08.jpg",
-     "subtitle": "Response Measure 2 Beat 456",
+     "subtitle": "Exciting Measure 2",
      "note": ""
     },
     {
      "src": "waltz-finale-1/09.jpg",
-     "subtitle": "Response Orphan 3",
+     "subtitle": "Exciting Orphan 3",
      "note": ""
     },
     {
      "src": "waltz-finale-1/10.jpg",
-     "subtitle": "Ominous Measure 1",
+     "subtitle": "Response Measure 1",
      "note": ""
     },
     {
      "src": "waltz-finale-1/11.jpg",
-     "subtitle": "Ominous Measure 2",
+     "subtitle": "Response Measure 2",
      "note": ""
     },
     {
      "src": "waltz-finale-1/12.jpg",
-     "subtitle": "Boms Measure 1",
+     "subtitle": "Response Orphan 3",
      "note": ""
     },
     {
      "src": "waltz-finale-1/13.jpg",
-     "subtitle": "Boms Orphan 2",
+     "subtitle": "Ominous Measure 1",
      "note": ""
     },
     {
      "src": "waltz-finale-1/14.jpg",
-     "subtitle": "15-Point Cascade Measure 1",
+     "subtitle": "Ominous Measure 2",
      "note": ""
     },
     {
      "src": "waltz-finale-1/15.jpg",
-     "subtitle": "15-Point Cascade Measure 2",
+     "subtitle": "Boms Measure 1",
      "note": ""
     },
     {
      "src": "waltz-finale-1/16.jpg",
+     "subtitle": "Boms Orphan 2",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/17.jpg",
+     "subtitle": "15-Point Cascade Measure 1",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/18.jpg",
+     "subtitle": "15-Point Cascade Measure 2",
+     "note": ""
+    },
+    {
+     "src": "waltz-finale-1/19.jpg",
      "subtitle": "15-Point Cascade Orphan 3",
      "note": ""
     }
@@ -2160,7 +2175,7 @@
    "id": "waltz-epilogue",
    "name": "18 · Epilogue",
    "section": "Waltz",
-   "fingerprint": "1jylhe7",
+   "fingerprint": "y6iiuh",
    "frames": [
     {
      "src": "waltz-epilogue/01.jpg",
