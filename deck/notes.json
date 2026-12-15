@@ -78,7 +78,7 @@
    "number": 2,
    "part": "",
    "title": "2 · Theme 1 variation: 2 lines",
-   "overview": "This is the honeymoon stage of your journey together, so peppy, all is fun",
+   "overview": "",
    "columns": [
     "Counts",
     "Choreo",
@@ -336,7 +336,7 @@
    "number": 5,
    "part": "",
    "title": "5 · Hearts adrift: Part 1",
-   "overview": "This is the only non-joyful moment in the polka. Some polka on the circle, a dip, then F escape, L sad, they reunite and all is well again.\nMood is worried, scared\n\nDemo videos:\nHearts adrift to turn cascade",
+   "overview": "This is the only non-joyful moment in the polka. Some polka on the circle, a dip, then F escape, L sad, they reunite and all is well again.\nMood is worried, scared\n\nDemo videos:\nHearts adrift to turn cascade, Hearts adrift to top of unfurling pyramid as couple 13 (balcony view)",
    "columns": [
     "Counts",
     "Choreo",
@@ -447,7 +447,7 @@
    "number": 5,
    "part": "",
    "title": "5 · Hearts adrift: Part 2 (pas de basque → L show off)",
-   "overview": "You have now gotten past the uncertainty of hearts adrift, and your love has triumphed!\n\nDemo videos:\nHearts adrift to turn cascade,  Leads show off: slightly better view",
+   "overview": "You have now gotten past the uncertainty of hearts adrift, and your love has triumphed!\n\nDemo videos:\nHearts adrift to turn cascade,  Leads show off to top of pyramid,  Hearts adrift to top of unfurling pyramid as couple 13 (balcony view)",
    "columns": [
     "Counts",
     "Choreo",
@@ -588,7 +588,7 @@
    "number": 8,
    "part": "",
    "title": "8 · Line → X → grid prep",
-   "overview": "We’re still happy here, just saying bye to our partners to hang out with buds for a bit",
+   "overview": "",
    "columns": [
     "Counts",
     "Choreo",
@@ -681,7 +681,7 @@
    "number": 9,
    "part": "",
    "title": "9 · Triumphant grid crossing",
-   "overview": "Start in L grid and F grid next to each other, grids gallop through each other, then reunite into 1 grid. Do some cascade dips on the grid.\n\nDemo videos:\nGrid cascades up to plank lift,",
+   "overview": "Start in L grid and F grid next to each other, grids gallop through each other, then reunite into 1 grid. Do some cascade dips on the grid.\n\nDemo videos:\nLeads show off to top of pyramid,  Hearts adrift to top of unfurling pyramid as couple 13 (balcony view),\nGrid cascades up to plank lift,",
    "columns": [
     "Counts",
     "Choreo",
@@ -714,7 +714,7 @@
    "number": 10,
    "part": "",
    "title": "10 · 4×4 grid cascades",
-   "overview": "Start in L grid and F grid next to each other, grids gallop through each other, then reunite into 1 grid. Do some cascade dips on the grid.\n\nDemo videos:\nGrid cascades up to plank lift,",
+   "overview": "Start in L grid and F grid next to each other, grids gallop through each other, then reunite into 1 grid. Do some cascade dips on the grid.\n\nDemo videos:\nGrid cascades up to plank lift, Plank lift + poisson cascade as group 4,  Hearts adrift to top of unfurling pyramid as couple 13 (balcony view)",
    "columns": [
     "Counts",
     "Choreo",
@@ -963,9 +963,9 @@
     ],
     [
      "Measure 6",
-     "Prep for triangle lift\n“Down” on 4. \nWest side: L wrap left arm around Fs hips,",
+     "Prep for triangle lift\n“Down” on 4. \nWest side: L wrap left arm around Fs hips, right arm akimbo\nEast side: L wrap right arm around Fs hips, left arm akimbo",
      "",
-     "Wrap right arm around Fs hips, left arm akimbo"
+     ""
     ],
     [
      "Measure 7-8",
@@ -994,6 +994,12 @@
     "L notes"
    ],
    "rows": [
+    [
+     "Get to startin",
+     "",
+     "Turn over right shoulder",
+     ""
+    ],
     [
      "Measures 1-2",
      "Starting positions",
@@ -2515,6 +2521,42 @@
  "extras": [
   {
    "dance": "Polka",
+   "number": 2,
+   "formation": "",
+   "notes": [],
+   "links": [
+    {
+     "text": "2 lines to top of hearts adrift as couple 13",
+     "url": "https://youtu.be/Osj2CuVsmxs?si=uTdZp7KdCOmnFT_y"
+    }
+   ]
+  },
+  {
+   "dance": "Polka",
+   "number": 3,
+   "formation": "",
+   "notes": [],
+   "links": [
+    {
+     "text": "2 lines to top of hearts adrift as couple 13",
+     "url": "https://youtu.be/Osj2CuVsmxs?si=uTdZp7KdCOmnFT_y"
+    }
+   ]
+  },
+  {
+   "dance": "Polka",
+   "number": 4,
+   "formation": "",
+   "notes": [],
+   "links": [
+    {
+     "text": "2 lines to top of hearts adrift as couple 13",
+     "url": "https://youtu.be/Osj2CuVsmxs?si=uTdZp7KdCOmnFT_y"
+    }
+   ]
+  },
+  {
+   "dance": "Polka",
    "number": 5,
    "formation": "",
    "notes": [
@@ -2527,8 +2569,12 @@
      "url": "https://youtu.be/My-m8A3UDwQ"
     },
     {
-     "text": "Leads show off: slightly better view",
-     "url": "https://youtu.be/svVRsu11HEw"
+     "text": "Hearts adrift to top of unfurling pyramid as couple 13 (balcony view)",
+     "url": "https://youtu.be/nsrYbgxg3Y4?si=97KSZEn6D9QXbzoK"
+    },
+    {
+     "text": "Leads show off to top of pyramid",
+     "url": "https://youtu.be/5XcNBn7TOsA?si=6qGj893wZoRqg6iP"
     }
    ]
   },
@@ -2541,6 +2587,42 @@
     {
      "text": "Hearts adrift to turn cascade",
      "url": "https://youtu.be/My-m8A3UDwQ"
+    },
+    {
+     "text": "Leads show off to top of pyramid",
+     "url": "https://youtu.be/5XcNBn7TOsA?si=6qGj893wZoRqg6iP"
+    },
+    {
+     "text": "Hearts adrift to top of unfurling pyramid as couple 13 (balcony view)",
+     "url": "https://youtu.be/nsrYbgxg3Y4?si=97KSZEn6D9QXbzoK"
+    }
+   ]
+  },
+  {
+   "dance": "Polka",
+   "number": 7,
+   "formation": "",
+   "notes": [],
+   "links": [
+    {
+     "text": "Hearts adrift to top of unfurling pyramid as couple 13 (balcony view)",
+     "url": "https://youtu.be/nsrYbgxg3Y4?si=97KSZEn6D9QXbzoK"
+    }
+   ]
+  },
+  {
+   "dance": "Polka",
+   "number": 8,
+   "formation": "",
+   "notes": [],
+   "links": [
+    {
+     "text": "Leads show off to top of pyramid",
+     "url": "https://youtu.be/5XcNBn7TOsA?si=6qGj893wZoRqg6iP"
+    },
+    {
+     "text": "Hearts adrift to top of unfurling pyramid as couple 13 (balcony view)",
+     "url": "https://youtu.be/nsrYbgxg3Y4?si=97KSZEn6D9QXbzoK"
     }
    ]
   },
@@ -2550,6 +2632,14 @@
    "formation": "",
    "notes": [],
    "links": [
+    {
+     "text": "Leads show off to top of pyramid",
+     "url": "https://youtu.be/5XcNBn7TOsA?si=6qGj893wZoRqg6iP"
+    },
+    {
+     "text": "Hearts adrift to top of unfurling pyramid as couple 13 (balcony view)",
+     "url": "https://youtu.be/nsrYbgxg3Y4?si=97KSZEn6D9QXbzoK"
+    },
     {
      "text": "Grid cascades up to plank lift",
      "url": "https://youtu.be/w3VEWr4Xdoo"
@@ -2565,6 +2655,14 @@
     {
      "text": "Grid cascades up to plank lift",
      "url": "https://youtu.be/w3VEWr4Xdoo"
+    },
+    {
+     "text": "Plank lift + poisson cascade as group 4",
+     "url": "https://youtu.be/19A0tPz_QwE"
+    },
+    {
+     "text": "Hearts adrift to top of unfurling pyramid as couple 13 (balcony view)",
+     "url": "https://youtu.be/nsrYbgxg3Y4?si=97KSZEn6D9QXbzoK"
     }
    ]
   },
@@ -2582,13 +2680,34 @@
   },
   {
    "dance": "Waltz",
+   "number": 1,
+   "formation": "",
+   "notes": [],
+   "links": [
+    {
+     "text": "Intro skit",
+     "url": "https://youtube.com/shorts/ES0u3cWQ8TE?feature=share"
+    },
+    {
+     "text": "Intro skit explanation",
+     "url": "https://youtu.be/EUVGTjWbMac"
+    }
+   ]
+  },
+  {
+   "dance": "Waltz",
    "number": 2,
    "formation": "Outside + Inside Circles",
    "notes": [
     "Beats 1-3: flying leg lift",
     "Beats 4-6: frame up in this orientation"
    ],
-   "links": []
+   "links": [
+    {
+     "text": "Flying legs to top of little boxes (as an inside couple for turning gears)",
+     "url": "https://youtu.be/EDvkYaDs7vw"
+    }
+   ]
   },
   {
    "dance": "Waltz",
@@ -2599,6 +2718,10 @@
     {
      "text": "3–4.",
      "url": "https://youtu.be/4hFv9szhATw"
+    },
+    {
+     "text": "Flying legs to top of little boxes (as an inside couple for turning gears)",
+     "url": "https://youtu.be/EDvkYaDs7vw"
     }
    ]
   },
@@ -2611,6 +2734,10 @@
     {
      "text": "3–4.",
      "url": "https://youtu.be/4hFv9szhATw"
+    },
+    {
+     "text": "Flying legs to top of little boxes (as an inside couple for turning gears)",
+     "url": "https://youtu.be/EDvkYaDs7vw"
     }
    ]
   },
@@ -2625,8 +2752,28 @@
      "url": "https://youtu.be/JB0ex0Drx6k"
     },
     {
+     "text": "Flying legs to top of little boxes (as an inside couple for turning gears)",
+     "url": "https://youtu.be/EDvkYaDs7vw"
+    },
+    {
      "text": "5–6. Turning Gears to Big Strings (outside circle)",
      "url": "https://youtu.be/_vVnN-vFix4"
+    }
+   ]
+  },
+  {
+   "dance": "Waltz",
+   "number": 6,
+   "formation": "",
+   "notes": [],
+   "links": [
+    {
+     "text": "Flying legs to top of little boxes (as an inside circle couple for turning gears)",
+     "url": "https://youtu.be/EDvkYaDs7vw"
+    },
+    {
+     "text": "Theme 1: Big strings (to start of Box Skit)",
+     "url": "https://youtu.be/aeOI4MBvhrM"
     }
    ]
   },
@@ -2637,7 +2784,7 @@
    "notes": [],
    "links": [
     {
-     "text": "https://youtu.be/DpsrO9qeZqo",
+     "text": "Box Skit",
      "url": "https://youtu.be/DpsrO9qeZqo"
     }
    ]
@@ -2673,42 +2820,96 @@
    "number": 10,
    "formation": "outside circle → inside circle",
    "notes": [],
-   "links": []
+   "links": [
+    {
+     "text": "Unfurling spiral (as call and response group 1)",
+     "url": "https://youtu.be/rrFiRACuR5M"
+    },
+    {
+     "text": "Call and response group 2",
+     "url": "https://youtu.be/91ZFbOJ-vQ4"
+    },
+    {
+     "text": "Call and response in X to descending ride as outside couple 12 for Theme 1 Bombastic (NOT TO SCALE)",
+     "url": "https://youtu.be/Fcn3-64oiJQ"
+    }
+   ]
   },
   {
    "dance": "Waltz",
    "number": 11,
    "formation": "X → |",
    "notes": [],
-   "links": []
+   "links": [
+    {
+     "text": "Call and response in X to descending ride as outside couple 12 for Theme 1 Bombastic (NOT TO SCALE)",
+     "url": "https://youtu.be/Fcn3-64oiJQ"
+    }
+   ]
   },
   {
    "dance": "Waltz",
    "number": 12,
    "formation": "| → diagonal line",
    "notes": [],
-   "links": []
+   "links": [
+    {
+     "text": "Call and response in X to descending ride as outside couple 12 for Theme 1 Bombastic (NOT TO SCALE)",
+     "url": "https://youtu.be/Fcn3-64oiJQ"
+    }
+   ]
   },
   {
    "dance": "Waltz",
    "number": 13,
    "formation": "diagonal → horizontal line",
    "notes": [],
-   "links": []
+   "links": [
+    {
+     "text": "Call and response in X to descending ride as outside couple 12 for Theme 1 Bombastic (NOT TO SCALE)",
+     "url": "https://youtu.be/Fcn3-64oiJQ"
+    }
+   ]
   },
   {
    "dance": "Waltz",
    "number": 14,
    "formation": "horizontal line",
    "notes": [],
-   "links": []
+   "links": [
+    {
+     "text": "Call and response in X to descending ride as outside couple 12 for Theme 1 Bombastic (NOT TO SCALE)",
+     "url": "https://youtu.be/Fcn3-64oiJQ"
+    }
+   ]
   },
   {
    "dance": "Waltz",
    "number": 15,
    "formation": "horizontal line",
    "notes": [],
-   "links": []
+   "links": [
+    {
+     "text": "Call and response in X to descending ride as outside couple 12 for Theme 1 Bombastic (NOT TO SCALE)",
+     "url": "https://youtu.be/Fcn3-64oiJQ"
+    },
+    {
+     "text": "Theme 1: Bombastic as an inside couple 8 (NOT TO SCALE)",
+     "url": "https://youtu.be/ivEOsGyIdPw"
+    }
+   ]
+  },
+  {
+   "dance": "Waltz",
+   "number": 16,
+   "formation": "",
+   "notes": [],
+   "links": [
+    {
+     "text": "Call and response in X to descending ride as outside couple 12 for Theme 1 Bombastic (NOT TO SCALE)",
+     "url": "https://youtu.be/Fcn3-64oiJQ"
+    }
+   ]
   }
  ]
 }
