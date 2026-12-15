@@ -771,7 +771,7 @@
    "number": 11,
    "part": "",
    "title": "11 · Unfurling pyramid",
-   "overview": "On every beat 4, a different row is reaching their final pyramid position (leads put right foot down), and the follows hit their snappy send out on the following beat 1.\nThe final pyramid position is denoted by the location where the lead plants their left foot.\nMood: grand, expansive, epic\nDemo videos:\nPlank lift + poisson cascade as group 4",
+   "overview": "On every beat 4, a different row is reaching their final pyramid position (leads put right foot down), and the follows hit their snappy send out on the following beat 1.\nThe final pyramid position is denoted by the location where the lead plants their left foot.\nMood: grand, expansive, epic\nDemo videos:\nPlank lift through finale as EAST side couple 7 (mimed lifts), Plank lift through finale as WEST side couple 73 (mimed lifts)",
    "columns": [
     "Counts",
     "Choreo",
@@ -887,7 +887,7 @@
     ],
     [
      "Orphan 2",
-     "1-2: Stop oriented L facing East, F facing W, take right to right hands",
+     "1-2: \nStop oriented L facing East, F facing W, take right to right hands",
      "",
      "",
      ""
@@ -899,7 +899,7 @@
    "number": 12,
    "part": "",
    "title": "12 · V finale",
-   "overview": "Snappy sendout cascade, pinwheel cascade, triangle lift, end in deep dip",
+   "overview": "Snappy sendout cascade, pinwheel cascade, triangle lift, end in deep dip\nDemo videos:\nPlank lift through finale as EAST side couple 7 (mimed lifts), Plank lift through finale as WEST side couple 73 (mimed lifts)",
    "columns": [
     "Counts",
     "Choreo",
@@ -909,19 +909,19 @@
    "rows": [
     [
      "Measure 1",
-     "L/F Shampoo out",
+     "L/F Shampoo out:\nTake 4 beats to sweep down  to horizontal arms\nLook at each other for 12, then look at arms\nSee demo video for east/west side for feet and arms",
      "",
      ""
     ],
     [
      "Measure 2",
-     "L/F Shampoo back in to frame",
+     "L/F Shampoo back in to frame:\nTake 4 beats to sweep up, ending in crossed arms\nOn the 34, collect feet underneath you to be ready for the reorient",
      "",
      ""
     ],
     [
      "Orphan 2",
-     "1-2 Frame R-R and reorient so F backing HG L Facing HG",
+     "1-2 Frame crossed hands and reorient so F backing HG L Facing HG",
      "",
      ""
     ],
@@ -975,8 +975,8 @@
     ],
     [
      "Measure 9",
-     "Finale dip! Dip is different depending on the side, always F head ends up on the outside\n12: Put down \n3: Deep dip hit\n4: F arm up",
-     "",
+     "Finale dip! Dip is different depending on the side, always F head ends up on the outside\n12: Put down \n3: F start leaning back into dip\n4: Deep dip hit + F arm up",
+     "Arm around Ls back (shoulder blades), not neck",
      ""
     ]
    ]
@@ -995,9 +995,9 @@
    ],
    "rows": [
     [
-     "Get to startin",
+     "Get to starting positions",
      "",
-     "Turn over right shoulder",
+     "Twirl over right shoulder to get dress to spread out",
      ""
     ],
     [
@@ -1046,7 +1046,7 @@
      "Measure 12",
      "",
      "Starting Position",
-     "1 Step (right foot)\n4 collect"
+     "1 Step (right foot)\nNOTE: plant your right foot a little ways UNDER the Fs skirt!! That way you won’t step on top of it!!\n4 collect"
     ],
     [
      "Measure 13",
@@ -2673,8 +2673,28 @@
    "notes": [],
    "links": [
     {
-     "text": "Plank lift + poisson cascade as group 4",
-     "url": "https://youtu.be/19A0tPz_QwE"
+     "text": "Plank lift through finale as EAST side couple 7 (mimed lifts)",
+     "url": "https://youtu.be/i5_pNLddP24"
+    },
+    {
+     "text": "Plank lift through finale as WEST side couple 73 (mimed lifts)",
+     "url": "https://youtu.be/3ylIg8-Ki3U"
+    }
+   ]
+  },
+  {
+   "dance": "Polka",
+   "number": 12,
+   "formation": "",
+   "notes": [],
+   "links": [
+    {
+     "text": "Plank lift through finale as EAST side couple 7 (mimed lifts)",
+     "url": "https://youtu.be/i5_pNLddP24"
+    },
+    {
+     "text": "Plank lift through finale as WEST side couple 73 (mimed lifts)",
+     "url": "https://youtu.be/3ylIg8-Ki3U"
     }
    ]
   },
