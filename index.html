@@ -5527,8 +5527,9 @@
       step("Measure 4");
       // Each outside couple now has an inside couple 1 tape anti-LOD of it (14 and 6, 15 and 7, …).
       // Exciting (Ariel, 12/14, WIP Waltz slide 7): everyone runs to the same role partner of that
-      // other couple, on the ¾ circle. The leads meet on the outside couple's spoke, the follows on
-      // the inside couple's spoke, the outside couple's dancer radially farther out in each pair.
+      // other couple, split across that spoke's inside-circle tape (Ariel, 12/14; first drawn on the
+      // ¾ circle). The leads meet on the outside couple's spoke, the follows on the inside couple's
+      // spoke, the outside couple's dancer radially farther out in each pair.
       // The two in a pair face each other.
       const homeAngle = new Map(items.map((item) => [item.number, angleOf(item)]));
       const tape = Math.PI / 8;
@@ -5541,7 +5542,7 @@
       const pairsSpots = items.flatMap((couple) => ["lead", "follow"].map((role) => {
         const outer = outside(couple);
         const spokeOwner = role === "lead" ? (outer ? couple.number : partnerOf.get(couple.number)) : (outer ? partnerOf.get(couple.number) : couple.number);
-        const radius = MIDDLE_RADIUS + (outer ? 1 : -1) * PIECE_RADIUS;
+        const radius = INNER_RADIUS + (outer ? 1 : -1) * PIECE_RADIUS;
         return {
           key: `${couple.number}:${role}`, number: couple.number, role, ring: null, step: null,
           displayMode: "leadFollow", groupColor: "neutral", facingMode: outer ? "in" : "out",
