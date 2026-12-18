@@ -25,7 +25,30 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # The runner's connection to github.com sometimes drops for a moment ("Connection reset by peer"),
+      # so if the first checkout fails, wait and try twice more before giving up.
+      - name: Check out the repo
+        id: checkout1
+        uses: actions/checkout@v4
+        continue-on-error: true
+
+      - name: Wait before retrying checkout
+        if: steps.checkout1.outcome == 'failure'
+        run: sleep 30
+
+      - name: Check out the repo (retry 1)
+        id: checkout2
+        if: steps.checkout1.outcome == 'failure'
+        uses: actions/checkout@v4
+        continue-on-error: true
+
+      - name: Wait before retrying checkout again
+        if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
+        run: sleep 60
+
+      - name: Check out the repo (retry 2)
+        if: steps.checkout1.outcome == 'failure' && steps.checkout2.outcome == 'failure'
+        uses: actions/checkout@v4
 
       - name: Copy the notes from the decks
         run: python3 tools/sync_notes.py
