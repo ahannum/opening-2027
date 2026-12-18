@@ -1081,8 +1081,10 @@
     // - section 11 puts the fast turn and the gallop to the V after Measure 14, as "Orphan 2" and "Next 3 measures";
     // - the turn cascade's two frames have no heading on the board, and its table has one row, "Measure 1-2";
     // - 11B's last row is labelled "Bom" in the Ground Truth, which is the player's Measure 3;
-    // - 13's Reach 3 is the table's "Orphan 3" (count like 4-5-6 of the last part).
+    // - 13's Reach 3 is the table's "Orphan 3" (count like 4-5-6 of the last part);
+    // - the V finale has two "Orphan 2" rows, so "#2" picks the second one with that label.
     const NOTE_ROWS_BY_FRAME = {
+      "final-v": Object.assign([], { 2: "Orphan 2#1", 7: "Orphan 2#2" }),
       "pyramid-to-v": ["Orphan 2", "Next 3 measures", "Next 3 measures", "Next 3 measures"],
       "turn-cascade": ["Measure 1-2", "Measure 1-2"],
       "waltz-line-cascade": Object.assign([], { 13: "Bom" }),
@@ -1131,7 +1133,9 @@
       const startsWith = (label, text) => label.trim().toLowerCase().startsWith(text.trim().toLowerCase());
       const fixed = NOTE_ROWS_BY_FRAME[story.id]?.[frameIndex];
       if (fixed) {
-        const rows = table.rows.flatMap((row, i) => (startsWith(row[0], fixed) ? [i] : []));
+        const [text, nth] = fixed.split("#");
+        const rows = table.rows.flatMap((row, i) => (startsWith(row[0], text) ? [i] : []));
+        if (nth && rows[nth - 1] !== undefined) return [rows[nth - 1]];
         if (rows.length) return rows;
       }
       // "Reach 1 Count 4 (4)" goes with the row "Reach 1 (1.5 measures)".

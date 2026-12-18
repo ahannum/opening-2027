@@ -3772,33 +3772,37 @@
       ));
     }
 
-    // Final V: couples hold their V spots for all 17 frames while the steps play out in place. Each row
+    // Final V: couples hold their V spots for every frame while the steps play out in place. Each row
     // (the two couples at the same height on each arm) has its own color. The cascade sends follows out
     // back to front, shown as the lead/follow split with the white follow half pointing away from the
     // V and the row color as a ring. The pinwheel steps keep the ring with every follow toward the
     // Honored Guests, and bold rings mark the rows dancing on those counts. The triangle steps show the
     // plain black and white split, with `follow` saying which way the follow's white half points
-    // (south is toward the Honored Guests).
+    // (south is toward the Honored Guests; "out" is away from the V's middle on each arm).
+    // The labels follow the Ground Truth "12 · V finale" table: L/F shampoo Measures 1–2, Orphan 2, then
+    // a new count, Measure 1 (cascade), 2 (pinwheel prep), Orphan 2, 3–9.
     const FINAL_V_ROW_COLORS = ["rose", "orange", "amber", "green", "teal", "blue", "violet", "pink"];
     const FINAL_V_STEPS = [
-      { counts: "(1–2)", step: "Pause", look: "rows" },
-      { counts: "(1–2)", step: "Start cascade, back to front (1 and 2 and 3 and 4 and)", look: "cascade", rowsSent: 4 },
-      { counts: "(3–4)", step: "Finish cascade", look: "cascade", rowsSent: 8 },
-      { counts: "(1–2)", step: "Pinwheel prep start", look: "pinwheel" },
-      { counts: "(3–4)", step: "Pinwheel prep end", look: "pinwheel" },
-      { counts: "(1–2)", step: "Pinwheel ready", look: "pinwheel" },
-      // The front four rows pinwheel on the first counts, then the back four.
-      { counts: "(1–2)", step: "Pinwheel start, front to back (1 and 2 and 3 and 4 and)", look: "pinwheel", boldRows: [4, 5, 6, 7] },
-      { counts: "(3–4)", step: "Finish pinwheels", look: "pinwheel", boldRows: [0, 1, 2, 3] },
-      { counts: "(1–2)", step: "Start triangle prep", look: "triangle", follow: "south" },
-      { counts: "(3–4)", step: "Finish triangle prep", look: "triangle", follow: "south" },
-      { counts: "(1–2)", step: "Triangle ½ rotation", look: "triangle", follow: "north" },
-      { counts: "(3–4)", step: "Triangle finish rotation", look: "triangle", follow: "south" },
-      { counts: "(1–2)", step: "Triangle second rotation", look: "triangle", follow: "north" },
-      { counts: "(3–4)", step: "Triangle end third rotation", look: "triangle", follow: "south" },
-      { counts: "(1–2)", step: "Hold triangle facing Honored Guests", look: "triangle", follow: "south" },
-      { counts: "(3–4)", step: "Down triangle", look: "triangle", follow: "south" },
-      { counts: "(1–2)", step: "Hit dip", look: "triangle", follow: "east" },
+      { label: "Measure 1", step: "L/F shampoo out", look: "rows" },
+      { label: "Measure 2", step: "L/F shampoo back in to frame", look: "rows" },
+      { label: "Orphan 2", step: "Frame and reorient, F backing Honored Guests", look: "pinwheel" },
+      { label: "Measure 1 (1–2)", step: "Start cascade, back to front (1 and 2 and 3 and 4 and)", look: "cascade", rowsSent: 4 },
+      { label: "Measure 1 (3–4)", step: "Finish cascade", look: "cascade", rowsSent: 8 },
+      { label: "Measure 2 (1–2)", step: "Pinwheel prep start", look: "pinwheel" },
+      { label: "Measure 2 (3–4)", step: "Pinwheel prep end", look: "pinwheel" },
+      { label: "Orphan 2", step: "Pinwheel ready", look: "pinwheel" },
+      // The front four rows pinwheel in Measure 3, then the back four in Measure 4.
+      { label: "Measure 3", step: "Pinwheel cascade, front four rows (1 and 2 and 3 and 4 and)", look: "pinwheel", boldRows: [4, 5, 6, 7] },
+      { label: "Measure 4", step: "Pinwheel cascade, back four rows", look: "pinwheel", boldRows: [0, 1, 2, 3] },
+      { label: "Measure 5", step: "Finish pinwheels, post-pinwheel stance", look: "pinwheel" },
+      { label: "Measure 6 (1–2)", step: "Start triangle prep", look: "triangle", follow: "south" },
+      { label: "Measure 6 (3–4)", step: "Finish triangle prep, down on 4", look: "triangle", follow: "south" },
+      { label: "Measure 7 (1–2)", step: "Triangle up and pause, facing Honored Guests", look: "triangle", follow: "south" },
+      { label: "Measure 7 (3–4)", step: "Rotate over L's left shoulder", look: "triangle", follow: "north" },
+      { label: "Measure 8 (1–2)", step: "Finish rotation", look: "triangle", follow: "south" },
+      { label: "Measure 8 (3–4)", step: "Pause, facing Honored Guests", look: "triangle", follow: "south" },
+      { label: "Measure 9 (1–2)", step: "Put down", look: "triangle", follow: "south" },
+      { label: "Measure 9 (3–4)", step: "Lean back, hit dip", look: "triangle", follow: "out" },
     ];
 
     function finalVSnapshots() {
@@ -3808,15 +3812,14 @@
       const rowOf = (number) => heights.indexOf(Math.round(spots[number][1]));
       const onLeftArm = (number) => spots[number][0] < CENTER.x;
 
-      let measure = 0;
       return FINAL_V_STEPS.map((step, frame) => {
-        if (step.counts === "(1–2)") measure += 1;
         const look = (number) => {
           const rowColor = FINAL_V_ROW_COLORS[rowOf(number)];
           if (step.look === "triangle") {
-            // The lead's black half sits opposite the follow.
+            // The lead's black half sits opposite the follow; "out" puts the follow's head outside the V.
             const opposite = { north: "south", south: "north", east: "west", west: "east" };
-            return { displayMode: "leadFollow", facingMode: opposite[step.follow], groupColor: "neutral" };
+            const follow = step.follow === "out" ? (onLeftArm(number) ? "west" : "east") : step.follow;
+            return { displayMode: "leadFollow", facingMode: opposite[follow], groupColor: "neutral" };
           }
           if (step.look === "pinwheel") {
             // Lead north puts every follow's white half toward the Honored Guests.
@@ -3833,7 +3836,7 @@
           }
           return { displayMode: "partner", groupColor: rowColor };
         };
-        return storyFrameSnapshot("Final V", spots, frame, `Measure ${measure} ${step.counts} ${step.step}`, look);
+        return storyFrameSnapshot("Final V", spots, frame, `${step.label} ${step.step}`, look);
       });
     }
 
